@@ -19,7 +19,7 @@
 ## ページ
 
 - [トップ](https://www.d-umihotaru.com/): 宿の概要、お部屋、設備、過ごし方、お客様の声、よくあるご質問
-- [料金・宿泊プラン](https://www.d-umihotaru.com/plan.html): 宿泊料金、追加料金、出張そば打ちプラン
+- [料金・宿泊プラン](https://www.d-umihotaru.com/plan.html): 宿泊料金、追加料金
 - [アクセス](https://www.d-umihotaru.com/access.html): 車・電車での行き方、各地からの所要時間、駐車場
 - [周辺観光ガイド](https://www.d-umihotaru.com/area-guide.html): 海水浴場、大山スキー場、大山寺、温泉、食事処
 
