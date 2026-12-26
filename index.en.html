@@ -20,20 +20,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="naver-site-verification" content="9ff22343953cfe41d4ccbeecefa47b9f16d0daad" />
-    
     <link rel="canonical" href="https://www.d-umihotaru.com/index.en.html">
     <link rel="alternate" hreflang="ja" href="https://www.d-umihotaru.com/">
     <link rel="alternate" hreflang="en" href="https://www.d-umihotaru.com/index.en.html">
     <link rel="alternate" hreflang="ko" href="https://www.d-umihotaru.com/index.kr.html">
     <link rel="alternate" hreflang="x-default" href="https://www.d-umihotaru.com/">
-
-    <meta name="theme-color" content="#f2fdff">
+    <meta name="theme-color" content="#ffffff">
     <link rel="icon" href="./assets/images/favicon.png">
     <link rel="apple-touch-icon" href="./assets/images/favicon.png">
-
     <title>DAISEN UMIHOTARU | Private Villa near Mt. Daisen, Tottori</title>
     <meta name="description" content="Stay as if you live by the sea near Mt. Daisen, Tottori. Private villa for up to 14 with sea-view bath, BBQ, full kitchen. 4 hrs from Osaka, 25 min to ski.">
-
     <meta property="og:title" content="DAISEN UMIHOTARU | Private Villa near Mt. Daisen, Tottori">
     <meta property="og:description" content="Stay as if you live by the sea near Mt. Daisen, Tottori. A private oceanfront villa for up to 14 guests — sea-view bath, BBQ terrace, full kitchen. A peaceful rural-Japan escape, 4 hrs from Osaka.">
     <meta property="og:type" content="website">
@@ -45,7 +41,6 @@
     <meta name="twitter:title" content="DAISEN UMIHOTARU | Private Villa near Mt. Daisen, Tottori">
     <meta name="twitter:description" content="Oceanfront villa near Mt. Daisen, Tottori. Whole-house rental for 14 with sea-view bath, BBQ, full kitchen. 4 hrs from Osaka, 25 min to ski resort.">
     <meta name="twitter:image" content="https://www.d-umihotaru.com/assets/images/og.jpg">
-
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -53,7 +48,6 @@
       "@id": "https://www.d-umihotaru.com/#villa",
       "identifier": "DAISEN-UMIHOTARU-001",
       "name": "DAISEN UMIHOTARU",
-      "alternateName": "Daisen Umihotaru",
       "url": "https://www.d-umihotaru.com/index.en.html",
       "description": "Private villa in Daisen, Tottori, Japan. Accommodates up to 14 guests with ocean views, BBQ, and full kitchen. 8 min drive to Kiryo Beach.",
       "telephone": "",
@@ -86,6 +80,8 @@
         "name": "DAISEN UMIHOTARU",
         "numberOfBedrooms": 4,
         "numberOfBathroomsTotal": 2,
+        "numberOfFullBathrooms": 1,
+        "numberOfPartialBathrooms": 1,
         "floorSize": {
           "@type": "QuantitativeValue",
           "value": 200,
@@ -108,7 +104,6 @@
       "priceRange": "¥36,000〜"
     }
     </script>
-
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -167,7 +162,7 @@
           "name": "How do I get there from Osaka and the Kansai area?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It takes about 4 hours by car from Osaka. Take the Chugoku Expressway and the Yonago Expressway, then exit the Sanin Expressway at Nawa IC; the villa is about 3 minutes from there. It is about 3 hours from Kobe and about 2.5 hours from Okayama. By train, the villa is about a 3-minute walk from Nawa Station on the JR Sanin Main Line."
+            "text": "It takes about 4 hours by car from Osaka. Take the Chugoku Expressway and the Yonago Expressway, then exit the Sanin Expressway at Nawa IC; the villa is about 3 minutes from there. It is about 3.5 hours from Kobe and about 2.5 hours from Okayama. By train, the villa is about a 3-minute walk from Nawa Station on the JR Sanin Main Line."
           }
         },
         {
@@ -213,1159 +208,85 @@
       ]
     }
     </script>
-
-    <link rel="preload" as="image" href="./assets/images/fv.webp" type="image/webp" fetchpriority="high">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preconnect" href="https://unpkg.com" crossorigin>
-    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
-
-    <script src="https://unpkg.com/lucide@0.460.0" defer></script>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js" defer></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/lenis/1.0.45/lenis.min.js" defer></script>
-
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        ink: '#123a4a',       /* Deep navy-teal */
-                        charcoal: '#cffafe',  /* Cyan 100 */
-                        sand: '#f2fdff',      /* Custom */
-                        stone: '#67e8f9',     /* Cyan 300 */
-                        accent: '#06b6d4',    /* Cyan 500 */
-                        ocean: '#0891b2',     /* Cyan 600 */
-                        white: '#ffffff',
-                    },
-                    fontFamily: {
-                        sans: ['"Zen Kaku Gothic New"', 'sans-serif'],
-                        serif: ['"Cormorant Garamond"', 'serif'],
-                        mincho: ['"Zen Old Mincho"', 'serif'],
-                    },
-                    spacing: {
-                        '128': '32rem',
-                    }
-                }
-            }
-        }
-    </script>
-    <style>
-        body {
-            background-color: #f2fdff;
-            color: #123a4a;
-            font-feature-settings: "palt";
-        }
-        html.lenis, html.lenis body { height: auto; }
-        .lenis.lenis-smooth { scroll-behavior: auto !important; }
-        .lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
-        .lenis.lenis-stopped { overflow: hidden; }
-        .lenis.lenis-scrolling iframe { pointer-events: none; }
-        .writing-vertical {
-            writing-mode: vertical-rl;
-            text-orientation: upright;
-            letter-spacing: 0.15em;
-        }
-        .reveal-img-container {
-            overflow: hidden;
-            position: relative;
-            border-radius: 2px;
-        }
-        .reveal-img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            transform: scale(1.2);
-        }
-        .char {
-            display: inline-block;
-            opacity: 0;
-            transform: translateY(20px);
-        }
-        .noise-overlay {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            pointer-events: none;
-            z-index: 9999;
-            opacity: 0.05;
-            mix-blend-mode: multiply;
-            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
-        }
-
-        /* --- FAQ / Accordion Styles --- */
-        .faq-card {
-            background-color: #ffffff;
-            border-radius: 4px;
-            margin-bottom: 16px;
-            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
-            overflow: hidden;
-            border: 1px solid rgba(103, 232, 249, 0.1);
-        }
-        .faq-question {
-            width: 100%;
-            padding: 24px;
-            background: none;
-            border: none;
-            text-align: left;
-            font-family: "Zen Old Mincho", serif;
-            font-size: 1.1rem;
-            font-weight: bold;
-            color: #123a4a;
-            cursor: pointer;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            line-height: 1.5;
-            transition: background-color 0.3s;
-        }
-        .faq-question:focus-visible {
-            outline: 2px solid #06b6d4;
-            outline-offset: -2px;
-        }
-        .faq-question:hover {
-            background-color: #fcfcfc;
-        }
-        .faq-arrow {
-            display: inline-block;
-            width: 10px;
-            height: 10px;
-            border-right: 2px solid #06b6d4;
-            border-bottom: 2px solid #06b6d4;
-            transform: rotate(45deg);
-            transition: transform 0.3s ease;
-            margin-left: 15px;
-            flex-shrink: 0;
-        }
-        .faq-question.active .faq-arrow {
-            transform: rotate(225deg);
-        }
-        .faq-answer {
-            max-height: 0;
-            overflow: hidden;
-            transition: max-height 0.3s ease-out;
-            border-top: 1px solid transparent;
-        }
-        .faq-content {
-            padding: 10px 24px 30px 24px;
-            font-family: "Zen Kaku Gothic New", sans-serif;
-            font-size: 0.95rem;
-            line-height: 1.8;
-            color: #123a4a;
-            opacity: 0.9;
-        }
-        .faq-content p {
-            margin-bottom: 1em;
-            margin-top: 0;
-        }
-        .faq-content p:last-child {
-            margin-bottom: 0;
-        }
-        .faq-note {
-            color: #06b6d4;
-            font-size: 0.9rem;
-            font-weight: 500;
-        }
-        .skip-link {
-            position: absolute;
-            top: -100%;
-            left: 50%;
-            transform: translateX(-50%);
-            background: #06b6d4;
-            color: #fff;
-            padding: 8px 24px;
-            z-index: 100;
-            font-size: 0.875rem;
-            border-radius: 0 0 4px 4px;
-            transition: top 0.2s;
-        }
-        .skip-link:focus {
-            top: 0;
-        }
-        #back-to-top {
-            position: fixed;
-            bottom: 2rem;
-            right: 2rem;
-            width: 44px;
-            height: 44px;
-            background: #06b6d4;
-            color: #fff;
-            border: none;
-            border-radius: 50%;
-            cursor: pointer;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            opacity: 0;
-            pointer-events: none;
-            transition: opacity 0.3s, background-color 0.3s;
-            z-index: 40;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
-        }
-        #back-to-top.visible { opacity: 1; pointer-events: auto; }
-        #back-to-top:hover { background: #0891b2; }
-        @media (prefers-reduced-motion: reduce) {
-            *, *::before, *::after {
-                animation-duration: 0.01ms !important;
-                animation-iteration-count: 1 !important;
-                transition-duration: 0.01ms !important;
-                scroll-behavior: auto !important;
-            }
-            .char { opacity: 1; transform: none; }
-            .reveal-img { transform: none; }
-        }
-        /* --- Season Cards --- */
-        .season-card { position: relative; overflow: hidden; border-radius: 4px; min-height: 280px; display: flex; align-items: flex-end; }
-        .season-card::before { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,0.65) 0%, transparent 60%); z-index: 1; }
-        .season-card-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 0.7s; }
-        .season-card-content { position: relative; z-index: 2; padding: 24px; color: #fff; }
-        /* --- Review Carousel --- */
-        .review-carousel { position: relative; overflow: hidden; }
-        .review-track { display: flex; transition: transform 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94); }
-        .review-slide { min-width: 100%; padding: 0 4px; box-sizing: border-box; }
-        @media (min-width: 768px) { .review-slide { min-width: 50%; } }
-        .review-nav { position: absolute; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; border-radius: 50%; background: rgba(255,255,255,0.9); border: 1px solid rgba(0,0,0,0.08); box-shadow: 0 2px 8px rgba(0,0,0,0.1); display: flex; align-items: center; justify-content: center; cursor: pointer; z-index: 10; transition: all 0.2s; color: #1a1a1a; }
-        .review-nav:hover { background: #fff; box-shadow: 0 4px 16px rgba(0,0,0,0.15); transform: translateY(-50%) scale(1.08); }
-        .review-nav.prev { left: -8px; }
-        .review-nav.next { right: -8px; }
-        @media (min-width: 768px) { .review-nav.prev { left: -22px; } .review-nav.next { right: -22px; } }
-        .review-dots { display: flex; justify-content: center; gap: 8px; margin-top: 28px; }
-        .review-dot { width: 8px; height: 8px; border-radius: 50%; background: rgba(0,0,0,0.15); border: none; cursor: pointer; transition: all 0.3s; padding: 0; }
-        .review-dot.active { background: #b8860b; width: 24px; border-radius: 4px; }
-    </style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cabin:wght@400;700&family=Zen+Antique&display=swap" rel="stylesheet">
+<link href="assets/css/site.css" rel="stylesheet">
 </head>
-<body class="antialiased">
-    <a href="#main-content" class="skip-link">Skip to main content</a>
+<body class="p-index">
+<a class="skip" href="#main-content">Skip to main content</a>
+<header class="top"><a class="logo" href="index.en.html">DAISEN UMIHOTARU</a>
+<nav class="wide" aria-label="Menu"><a href="#story">About</a><a href="#Room">Rooms</a><a href="#experience">Things to Do</a><a href="#reviews">Reviews</a><a href="#faq">Q&amp;A</a><a href="plan.en.html">Rates</a><a href="access.en.html">Access</a><a href="area-guide.en.html">Area Guide</a></nav><div class="lang wide"><a href="index.html" lang="ja">日本語</a><span aria-current="true">English</span><a href="index.kr.html" lang="ko">한국어</a></div><a class="btn wide" href="https://airhost124545.airhost.co/en/houses/807014" target="_blank" rel="noopener noreferrer" onclick="gtag('event', 'reserve_button_click', {language: 'en'});">Reserve</a>
+<details class="menu"><summary>Menu</summary><div><nav><a href="#story">About</a><a href="#Room">Rooms</a><a href="#experience">Things to Do</a><a href="#reviews">Reviews</a><a href="#faq">Q&amp;A</a><a href="plan.en.html">Rates</a><a href="access.en.html">Access</a><a href="area-guide.en.html">Area Guide</a></nav><div class="lang"><a href="index.html" lang="ja">日本語</a><span aria-current="true">English</span><a href="index.kr.html" lang="ko">한국어</a></div></div></details></header>
+<main id="main-content">
+<section class="hero">
+<div class="say"><h1><span class="big"><span>Stay Listening</span> <span>to the Waves</span></span><span class="sub"><span>A private villa near Mt. Daisen, Tottori</span> <span>DAISEN UMIHOTARU</span></span></h1><a class="btn" href="https://airhost124545.airhost.co/en/houses/807014" target="_blank" rel="noopener noreferrer" onclick="gtag('event', 'reserve_button_click', {language: 'en'});">Check Availability</a></div>
+<div class="sea"><img src="assets/images/guest/guest-03.webp" alt="A child looking out of the window at the Sea of Japan" width="1200" height="900" fetchpriority="high"></div>
+<div class="line"><svg class="plan" viewBox="-92 -26 1156 262" role="img" aria-label="First floor plan: the entrance on the street side at left, the bath on the sea side at right">
+<text class="end" x="-60" y="42" font-size="20">Street</text>
+<a href="#niwa"><g data-room="niwa"><rect class="open" x="353" y="74" width="314" height="152"/><text x="510" y="150" font-size="18" style="--m:36px">Courtyard</text></g></a><a href="#story"><g data-room="genkan"><rect x="0" y="0" width="83" height="74"/><text x="42" y="37" font-size="15" class="s ">Entrance</text></g></a><g data-room="bed4"><rect x="18" y="74" width="104" height="152"/><text x="70" y="150" font-size="18" class="s ">Bedroom</text></g><a href="#ima"><g data-room="ima"><rect x="122" y="74" width="231" height="152"/><text x="238" y="150" font-size="18" class="s ">Living &amp; kitchen</text></g></a><g data-room="roka"><rect x="83" y="0" width="270" height="74"/></g><g data-room="senmen"><rect x="353" y="0" width="211" height="74"/><text x="458" y="37" font-size="18" style="--m:36px">Washroom</text></g><g data-room="wc"><rect x="556" y="74" width="79" height="37"/><text x="596" y="92" font-size="14" style="--m:36px">WC</text></g><g data-room="wc2"><rect x="292" y="0" width="61" height="32"/></g><g data-room="soko"><rect x="667" y="74" width="163" height="125"/><text x="748" y="136" font-size="18" style="--m:36px">Storage</text></g><g data-room="roka2"><rect x="564" y="0" width="266" height="74"/></g><a href="#furo"><g data-room="furo"><rect x="830" y="0" width="95" height="130"/><text x="878" y="65" font-size="18" style="--m:35px">Bath</text></g></a><path class="fine" d="M205 0v37M215 0v37M226 0v37M236 0v37M246 0v37M257 0v37M267 0v37M278 0v37M288 0v37"/><path class="fine" d="M635 0v37M646 0v37M658 0v37M670 0v37M681 0v37M692 0v37M704 0v37M716 0v37M727 0v37"/>
+<path class="fine" d="M925 150H985M925 142v16M985 142v16"/><text x="955" y="178" font-size="16">3m</text>
+<path class="wave" transform="translate(985 58) scale(.32)" d="M0 30C14 34 34 25 52 6C43 22 48 29 62 28C82 26 98 18 114 4C105 22 112 30 126 29C148 26 170 16 188 0C182 20 188 29 202 31C216 32 230 32 240 28"/><path class="wave" transform="translate(985 84) scale(.32)" d="M0 30C14 34 34 25 52 6C43 22 48 29 62 28C82 26 98 18 114 4C105 22 112 30 126 29C148 26 170 16 188 0C182 20 188 29 202 31C216 32 230 32 240 28"/><text class="end" x="1022" y="42" font-size="20">Sea</text></svg></div>
+</section>
+<dl class="facts"><div><dt>Private rental</dt><dd>One group a day</dd></div><div><dt>Guests</dt><dd>Up to 14</dd></div><div><dt>Size</dt><dd>4 bedrooms, about 200 m²</dd></div><div><dt>From the station</dt><dd>About 3 min walk from Nawa</dd></div><div><dt>From Osaka</dt><dd>About 4 hours by car</dd></div></dl>
+<div class="house">
+<aside class="side" aria-label="Where you are on the floor plan"><svg class="plan" viewBox="-4 -34 430 1084" aria-hidden="true">
+<text class="end" x="113" y="-12" font-size="25">1F</text><text class="end" x="336" y="-12" font-size="25">2F</text>
+<a href="#niwa"><g data-room="niwa"><rect class="open" x="0" y="353" width="152" height="314"/><text x="76" y="510" font-size="23" class="s ">Courtyard</text></g></a><a href="#story"><g data-room="genkan"><rect x="152" y="0" width="74" height="83"/><text x="189" y="42" font-size="13" class="s t">Entrance</text></g></a><g data-room="bed4"><rect x="0" y="18" width="152" height="104"/><text x="76" y="70" font-size="23" style="--m:33px">Bedroom</text></g><a href="#ima"><g data-room="ima"><rect x="0" y="122" width="152" height="231"/><text x="76" y="224" font-size="23" style="--m:29px">Living &amp;</text><text x="76" y="251" font-size="23" style="--m:29px">kitchen</text></g></a><g data-room="roka"><rect x="152" y="83" width="74" height="270"/></g><g data-room="senmen"><rect x="152" y="353" width="74" height="211"/><text x="189" y="458" font-size="13" class="s t">Washroom</text></g><g data-room="wc"><rect x="115" y="556" width="37" height="79"/><text x="134" y="596" font-size="18" class="s ">WC</text></g><g data-room="wc2"><rect x="194" y="292" width="32" height="61"/></g><g data-room="soko"><rect x="27" y="667" width="125" height="163"/><text x="90" y="748" font-size="23" class="s ">Storage</text></g><g data-room="roka2"><rect x="152" y="564" width="74" height="266"/></g><a href="#furo"><g data-room="furo"><rect x="96" y="830" width="130" height="95"/><text x="161" y="878" font-size="23" style="--m:36px">Bath</text></g></a><path class="fine" d="M189 205h37M189 215h37M189 226h37M189 236h37M189 246h37M189 257h37M189 267h37M189 278h37M189 288h37"/><path class="fine" d="M189 635h37M189 646h37M189 658h37M189 670h37M189 681h37M189 692h37M189 704h37M189 716h37M189 727h37"/><g transform="translate(255 0)"><a href="#nikai"><g data-room="nikai"><rect x="0" y="112" width="151" height="194"/><text x="54" y="209" font-size="18" style="--m:29px">Playroom</text></g></a><g data-room="bed3"><rect x="0" y="1" width="151" height="111"/><text x="76" y="56" font-size="23" style="--m:33px">Bedroom</text></g><g data-room="terrace"><rect x="94" y="306" width="57" height="157"/><text x="122" y="384" font-size="11" class="s t">Terrace</text></g><a href="#shinshitsu"><g data-room="shinshitsu"><rect x="0" y="752" width="163" height="173"/><text x="82" y="838" font-size="23" style="--m:36px">Bedroom</text></g></a><g data-room="bed2"><rect x="0" y="619" width="123" height="133"/><text x="62" y="686" font-size="23" class="s ">Bedroom</text></g><g data-room="kaidan"><rect x="123" y="619" width="40" height="133"/></g><path class="fine" d="M130 625h28M130 636h28M130 648h28M130 659h28M130 670h28M130 681h28M130 692h28M130 704h28M130 715h28"/><path class="fine" d="M114 185h34M114 195h34M114 205h34M114 215h34M114 225h34M114 235h34M114 245h34M114 255h34M114 265h34"/></g>
+<a href="#umi"><g data-room="umi"><rect class="sea-r" x="-2" y="962" width="426" height="84"/><path class="wave" transform="translate(6 970) scale(.85)" d="M0 30C14 34 34 25 52 6C43 22 48 29 62 28C82 26 98 18 114 4C105 22 112 30 126 29C148 26 170 16 188 0C182 20 188 29 202 31C216 32 230 32 240 28"/><path class="wave" transform="translate(212 970) scale(.85)" d="M0 30C14 34 34 25 52 6C43 22 48 29 62 28C82 26 98 18 114 4C105 22 112 30 126 29C148 26 170 16 188 0C182 20 188 29 202 31C216 32 230 32 240 28"/><text class="end" x="211" y="1024" font-size="25">Sea</text></g></a></svg></aside>
+<nav class="bar" aria-label="Where you are on the floor plan"><a href="#story" data-room="genkan" style="flex-grow:83" aria-label="Entrance"><span>Entrance</span></a><a href="#ima" data-room="ima" style="flex-grow:231" aria-label="Living room and kitchen"><span>Living room and kitchen</span></a><a href="#niwa" data-room="niwa" style="flex-grow:200" aria-label="Courtyard"><span>Courtyard</span></a><a href="#nikai" data-room="nikai" style="flex-grow:150" aria-label="2F"><span>2F</span></a><a href="#shinshitsu" data-room="shinshitsu" style="flex-grow:150" aria-label="Bedrooms"><span>Bedrooms</span></a><a href="#furo" data-room="furo" style="flex-grow:95" aria-label="Bath"><span>Bath</span></a><a href="#umi" data-room="umi" style="flex-grow:70" aria-label="Sea"><span>Sea</span></a></nav>
+<div class="rooms">
+<section id="story" data-at="genkan" class="gate"><h2>A house in a port town, one group a day</h2><div class="txt"><p>Mikuriya, Daisen Town, Tottori Prefecture. In this port town there is a house that welcomes just one group a day. Open a window, and the sea breeze and the sound of the waves come in.</p><p>A trip with family and friends, a gentle time with loved ones. The house sleeps up to 14, so even if children’s laughter echoes, you don’t need to worry about anyone.</p><p>Two staircases, maze-like rooms, and an ocean view filling the window. Spend your days here at your own pace.</p></div></section>
+<div id="Room"></div>
+<section id="ima" data-at="ima"><img src="assets/images/living.webp" alt="The living room with its long table" width="1280" height="960" class="lead" loading="lazy"><div class="two"><div class="txt"><h2>Living room and kitchen</h2><p>Follow the hallway from the entrance to the living room, where everyone gathers around a long table. Next to it is a full kitchen, where you can cook fresh ingredients from Daisen together.</p><p class="note">Salt, pepper and salad oil are provided. Please wash the cookware and tableware and put them back after use.</p></div><img src="assets/images/kitchen.webp" alt="The full kitchen" width="1440" height="960" loading="lazy"></div></section>
+<section id="niwa" data-at="niwa" class="yard"><div class="txt"><h2>Courtyard</h2><p>An open-air courtyard in the middle of the house. Three charcoal BBQ grills are free to use, and no reservation is needed.</p><p>The grills, grates, tongs, work gloves and charcoal extinguisher are in the storage shed facing the courtyard. Check the weather and bring them out whenever you like.</p></div><ul><li><b>At the house</b>3 BBQ grills, grates, tongs, work gloves, a charcoal extinguisher, dish soap and a scrubbing brush</li><li><b>Please bring</b>Charcoal, fire starters, food, seasonings, paper plates and cups</li><li><b>Cleaning up</b>Please wash the grate and put it back, too. Letting it burn a few extra minutes before the fire goes out loosens the residue, so it comes off easily with just water.</li></ul></section>
+<section id="nikai" data-at="nikai"><div class="txt"><h2>Playroom and terrace</h2><p>Take the stairs near the entrance up to the second floor. Get competitive around the ping-pong table, or try playing the retro Electone organ. There are shelves of manga too, so you can have fun indoors even on rainy days.</p><p>Out on the terrace there is a hammock. Lie back and look out at the sea.</p></div><div class="play"><img src="assets/images/ping-pong.webp" alt="The ping-pong room, with the sea outside the window" width="1280" height="960" loading="lazy"><img src="assets/images/area/hammock.webp" alt="The hammock on the terrace overlooking the sea" width="1477" height="1108" loading="lazy"><img src="assets/images/guest/guest-10.webp" alt="Children playing the Electone organ" width="900" height="1200" loading="lazy"><img src="assets/images/area/manga-books.webp" alt="Shelves lined with manga" width="1600" height="1200" loading="lazy"></div></section>
+<section id="shinshitsu" data-at="shinshitsu"><img src="assets/images/bedroom.webp" alt="The second-floor bedroom facing the sea" width="2000" height="1333" class="lead" loading="lazy"><div class="two"><div class="txt"><h2>Bedrooms</h2><p>There are four bedrooms. The one on the second floor closest to the sea has beds, and the other three have futons. Each family can sleep in its own room.</p></div><figure class="tall"><img src="assets/images/guest/guest-06.webp" alt="A bedroom in the light of the setting sun" width="900" height="1200" loading="lazy"><figcaption>A bedroom in the evening, photographed by a family who stayed here</figcaption></figure></div></section>
+<section id="furo" data-at="furo" class="bath"><img src="assets/images/bath.webp" alt="The bath, its window filled with the Sea of Japan" width="2000" height="1333" class="lead" loading="lazy"><div class="two"><div class="txt"><h2>Bath</h2><p>At the very end of the hallway is the bath, facing the sea. Around sunset, you can bathe in the evening light. It is spacious enough to share with children.</p><p class="note">Bath towels, face towels, toothbrushes, shampoo, conditioner, body soap and a hair dryer are provided. Please bring your own pajamas and razors.</p></div><figure class="tall"><img src="assets/images/guest/guest-01.webp" alt="A child pointing at the sunset through the bath window" width="900" height="1200" loading="lazy"><figcaption>The sunset from the bath, photographed by a family who stayed here</figcaption></figure></div></section>
+<section id="umi" data-at="umi"><img src="assets/images/area/nearby-sea.webp" alt="The Sea of Japan right beside the house" width="1600" height="1200" class="lead wideimg" loading="lazy"><div class="txt"><h2>Right behind the house, the Sea of Japan</h2><p>Outside the window are the Sea of Japan and the breakwater offshore. The sea is 3 m away. For swimming, Kiryo Beach is about 8 minutes by car.</p></div></section>
+</div></div>
 
-    <div id="mobile-menu" class="fixed inset-0 bg-sand z-[60] flex flex-col justify-center items-center opacity-0 pointer-events-none" role="dialog" aria-label="Menu">
-        <button id="mobile-menu-close" class="absolute top-6 right-6 md:right-12 text-ink p-2" aria-label="Close menu">
-            <i data-lucide="x" class="w-8 h-8"></i>
-        </button>
-        <nav class="flex flex-col gap-8 text-center">
-            <a href="#story" class="mobile-link text-2xl font-sans tracking-[0.15em] text-accent hover:text-accent transition-colors">About</a>
-            <a href="#Room" class="mobile-link text-2xl font-sans tracking-[0.15em] text-ink hover:text-accent transition-colors">Room & Facilities</a>
-            <a href="#experience" class="mobile-link text-2xl font-sans tracking-[0.15em] text-ink hover:text-accent transition-colors">Things to Do</a>
-            <a href="#reviews" class="mobile-link text-2xl font-sans tracking-[0.15em] text-ink hover:text-accent transition-colors">Reviews</a>
-            <a href="#faq" class="mobile-link text-2xl font-sans tracking-[0.15em] text-ink hover:text-accent transition-colors">Q&A</a>
-            <a href="plan.en.html" class="mobile-link text-2xl font-sans tracking-[0.15em] text-ink hover:text-accent transition-colors">Rates & Booking</a>
-            <a href="access.en.html" class="mobile-link text-2xl font-sans tracking-[0.15em] text-ink hover:text-accent transition-colors">Access</a>
-            <a href="area-guide.en.html" class="mobile-link text-2xl font-sans tracking-[0.15em] text-ink hover:text-accent transition-colors">Area Guide</a>
-            
-            <div class="flex gap-4 text-xl font-serif mt-4">
-                <span class="text-ink border-b border-ink">EN</span>
-                <span class="text-ink opacity-30">/</span>
-                <a href="index.kr.html" class="text-ink hover:text-accent transition-colors">KR</a>
-                <span class="text-ink opacity-30">/</span>
-                <a href="index.html" class="text-ink hover:text-accent transition-colors">JP</a>
-            </div>
+<section class="madori"><h2>Floor plan</h2><div class="floors"><figure><figcaption>2F</figcaption><svg class="plan" viewBox="-10 52 975 184" role="img" aria-label="Floor plan, 2F"><a href="#nikai"><g data-room="nikai"><rect x="112" y="75" width="194" height="151"/><text x="209" y="150" font-size="19" style="--m:36px">Playroom</text></g></a><g data-room="bed3"><rect x="1" y="75" width="111" height="151"/><text x="56" y="150" font-size="19" class="s ">Bedroom</text></g><g data-room="terrace"><rect x="306" y="75" width="157" height="57"/><text x="384" y="104" font-size="19" style="--m:34px">Terrace</text></g><a href="#shinshitsu"><g data-room="shinshitsu"><rect x="752" y="63" width="173" height="163"/><text x="838" y="144" font-size="19" style="--m:36px">Bedroom</text></g></a><g data-room="bed2"><rect x="619" y="103" width="133" height="123"/><text x="686" y="164" font-size="19" style="--m:29px">Bedroom</text></g><g data-room="kaidan"><rect x="619" y="63" width="133" height="40"/></g><path class="fine" d="M625 68v28M636 68v28M648 68v28M659 68v28M670 68v28M681 68v28M692 68v28M704 68v28M715 68v28"/><path class="fine" d="M185 78v34M195 78v34M205 78v34M215 78v34M225 78v34M235 78v34M245 78v34M255 78v34M265 78v34"/></svg></figure><figure><figcaption>1F</figcaption><svg class="plan" viewBox="-10 -10 975 246" role="img" aria-label="Floor plan, 1F"><a href="#niwa"><g data-room="niwa"><rect class="open" x="353" y="74" width="314" height="152"/><text x="510" y="150" font-size="19" style="--m:36px">Courtyard</text></g></a><a href="#story"><g data-room="genkan"><rect x="0" y="0" width="83" height="74"/><text x="42" y="37" font-size="15" class="s ">Entrance</text></g></a><g data-room="bed4"><rect x="18" y="74" width="104" height="152"/><text x="70" y="150" font-size="19" class="s ">Bedroom</text></g><a href="#ima"><g data-room="ima"><rect x="122" y="74" width="231" height="152"/><text x="238" y="150" font-size="19" class="s ">Living &amp; kitchen</text></g></a><g data-room="roka"><rect x="83" y="0" width="270" height="74"/></g><g data-room="senmen"><rect x="353" y="0" width="211" height="74"/><text x="458" y="37" font-size="19" style="--m:36px">Washroom</text></g><g data-room="wc"><rect x="556" y="74" width="79" height="37"/><text x="596" y="92" font-size="15" style="--m:36px">WC</text></g><g data-room="wc2"><rect x="292" y="0" width="61" height="32"/></g><g data-room="soko"><rect x="667" y="74" width="163" height="125"/><text x="748" y="136" font-size="19" style="--m:36px">Storage</text></g><g data-room="roka2"><rect x="564" y="0" width="266" height="74"/></g><a href="#furo"><g data-room="furo"><rect x="830" y="0" width="95" height="130"/><text x="878" y="65" font-size="19" style="--m:35px">Bath</text></g></a><path class="fine" d="M205 0v37M215 0v37M226 0v37M236 0v37M246 0v37M257 0v37M267 0v37M278 0v37M288 0v37"/><path class="fine" d="M635 0v37M646 0v37M658 0v37M670 0v37M681 0v37M692 0v37M704 0v37M716 0v37M727 0v37"/></svg></figure></div><div class="tallplan"><svg class="plan" viewBox="-4 -34 430 1084" aria-hidden="true">
+<text class="end" x="113" y="-12" font-size="25">1F</text><text class="end" x="336" y="-12" font-size="25">2F</text>
+<a href="#niwa"><g data-room="niwa"><rect class="open" x="0" y="353" width="152" height="314"/><text x="76" y="510" font-size="23" class="s ">Courtyard</text></g></a><a href="#story"><g data-room="genkan"><rect x="152" y="0" width="74" height="83"/><text x="189" y="42" font-size="13" class="s t">Entrance</text></g></a><g data-room="bed4"><rect x="0" y="18" width="152" height="104"/><text x="76" y="70" font-size="23" style="--m:33px">Bedroom</text></g><a href="#ima"><g data-room="ima"><rect x="0" y="122" width="152" height="231"/><text x="76" y="224" font-size="23" style="--m:29px">Living &amp;</text><text x="76" y="251" font-size="23" style="--m:29px">kitchen</text></g></a><g data-room="roka"><rect x="152" y="83" width="74" height="270"/></g><g data-room="senmen"><rect x="152" y="353" width="74" height="211"/><text x="189" y="458" font-size="13" class="s t">Washroom</text></g><g data-room="wc"><rect x="115" y="556" width="37" height="79"/><text x="134" y="596" font-size="18" class="s ">WC</text></g><g data-room="wc2"><rect x="194" y="292" width="32" height="61"/></g><g data-room="soko"><rect x="27" y="667" width="125" height="163"/><text x="90" y="748" font-size="23" class="s ">Storage</text></g><g data-room="roka2"><rect x="152" y="564" width="74" height="266"/></g><a href="#furo"><g data-room="furo"><rect x="96" y="830" width="130" height="95"/><text x="161" y="878" font-size="23" style="--m:36px">Bath</text></g></a><path class="fine" d="M189 205h37M189 215h37M189 226h37M189 236h37M189 246h37M189 257h37M189 267h37M189 278h37M189 288h37"/><path class="fine" d="M189 635h37M189 646h37M189 658h37M189 670h37M189 681h37M189 692h37M189 704h37M189 716h37M189 727h37"/><g transform="translate(255 0)"><a href="#nikai"><g data-room="nikai"><rect x="0" y="112" width="151" height="194"/><text x="54" y="209" font-size="18" style="--m:29px">Playroom</text></g></a><g data-room="bed3"><rect x="0" y="1" width="151" height="111"/><text x="76" y="56" font-size="23" style="--m:33px">Bedroom</text></g><g data-room="terrace"><rect x="94" y="306" width="57" height="157"/><text x="122" y="384" font-size="11" class="s t">Terrace</text></g><a href="#shinshitsu"><g data-room="shinshitsu"><rect x="0" y="752" width="163" height="173"/><text x="82" y="838" font-size="23" style="--m:36px">Bedroom</text></g></a><g data-room="bed2"><rect x="0" y="619" width="123" height="133"/><text x="62" y="686" font-size="23" class="s ">Bedroom</text></g><g data-room="kaidan"><rect x="123" y="619" width="40" height="133"/></g><path class="fine" d="M130 625h28M130 636h28M130 648h28M130 659h28M130 670h28M130 681h28M130 692h28M130 704h28M130 715h28"/><path class="fine" d="M114 185h34M114 195h34M114 205h34M114 215h34M114 225h34M114 235h34M114 245h34M114 255h34M114 265h34"/></g>
+<a href="#umi"><g data-room="umi"><rect class="sea-r" x="-2" y="962" width="426" height="84"/><path class="wave" transform="translate(6 970) scale(.85)" d="M0 30C14 34 34 25 52 6C43 22 48 29 62 28C82 26 98 18 114 4C105 22 112 30 126 29C148 26 170 16 188 0C182 20 188 29 202 31C216 32 230 32 240 28"/><path class="wave" transform="translate(212 970) scale(.85)" d="M0 30C14 34 34 25 52 6C43 22 48 29 62 28C82 26 98 18 114 4C105 22 112 30 126 29C148 26 170 16 188 0C182 20 188 29 202 31C216 32 230 32 240 28"/><text class="end" x="211" y="1024" font-size="25">Sea</text></g></a></svg></div><p class="dir"><span>Street side</span><span>Sea side</span></p>
+<dl class="kit"><div><dt>In the kitchen</dt><dd>Rice cooker, IH stove, refrigerator, microwave, coffee machine, cooking utensils, tableware (for large groups), IH tabletop stove, earthen pot</dd></div><div><dt>In the bath</dt><dd>Bath towels, face towels, toothbrushes, shampoo, conditioner, body soap, hair dryer</dd></div><div><dt>Around the house</dt><dd>Wi-Fi, washer-dryer, ping-pong table, board games, Electone organ, manga, parking for 4 cars (free)</dd></div></dl></section>
 
-            <a onclick="gtag('event', 'reserve_button_click', {language: 'en'});" href="https://airhost124545.airhost.co/en/houses/807014" target="_blank" rel="noopener noreferrer" class="mobile-link mt-4 bg-ocean text-white px-8 py-3 text-sm font-serif tracking-[0.2em] hover:bg-ink transition-all duration-300 shadow-md hover:shadow-lg rounded-sm inline-block">
-                RESERVE
-            </a>
-        </nav>
-    </div>
+<section id="experience" class="out"><h2>Out and about in Mikuriya</h2>
+<div class="trio">
+<article><img src="assets/images/fishing-rental.webp" alt="The fishing rods and buckets we lend for free" width="1200" height="900" loading="lazy"><h3>Go fishing</h3><p>We lend rods and buckets for sabiki fishing free of charge. No advance notice is needed: they are in the same storage shed as the BBQ grills. Mikuriya Fishing Port is about a 10-minute walk away.</p><p class="note">Bait, sabiki rigs and bait cages are sold at Komeri Hard &amp; Green Nawa, about 3 minutes by car. We also recommend bringing scissors, a fish gripper, a cool box and ice.</p></article>
+<article><img src="assets/images/area/seaside-promenade.webp" alt="The seaside road near the house" width="1600" height="1200" loading="lazy"><h3>Ride a bicycle</h3><p>There are two bicycles you can borrow for free. Take them shopping at the convenience store, or for a ride around the port and along the coast.</p></article>
+<article><img src="assets/images/mikuri-dinner.webp" alt="The chef at MIKURI" width="1186" height="793" loading="lazy"><h3>Walk to dinner</h3><p>Within walking distance is MIKURI, a restaurant that takes care with local ingredients. Good for a night on a longer stay, or a day when you’d rather not cook.</p></article></div>
+<div class="year" id="seasons">
+<article><img src="assets/images/area/nawa-park-cherry.webp" alt="Cherry trees in full bloom at Nawa Park" width="1280" height="960" loading="lazy"><h3>Spring<small>Late March to May</small></h3><p>Nawa Park, within walking distance, is known for its cherry blossoms. The roadside station sells bamboo shoots and other wild vegetables.</p></article>
+<article><img src="assets/images/area/nearby-sea.webp" alt="The Sea of Japan in summer" width="1600" height="1200" loading="lazy"><h3>Summer<small>June to September</small></h3><p>Kiryo Beach is about 8 minutes by car. After a swim, have a BBQ in the courtyard. At night you may see the lights of fishing boats offshore.</p></article>
+<article><img src="assets/images/area/mikuri-course-2.webp" alt="A dish made with seasonal ingredients" width="1600" height="1067" loading="lazy"><h3>Autumn<small>October to November</small></h3><p>The autumn leaves on Mt. Daisen are at their best from late October to early November. Buy seasonal seafood and crab, and cook them in the kitchen.</p></article>
+<article><img src="assets/images/area/ski.webp" alt="The ski area on Mt. Daisen" width="1200" height="900" loading="lazy"><h3>Winter<small>December to March</small></h3><p><a href="area-guide.en.html#ski">Daisen Ski Area</a> is about 25 minutes by car. Share a hot pot of local crab and fish, and on snowy days look out at the snow over the sea from the bath.</p></article></div></section>
 
-    <header class="fixed top-0 left-0 w-full z-50 py-4 md:py-6 px-6 md:px-12 flex justify-between items-start text-ink/80 bg-sand/80 backdrop-blur-sm border-b border-white/50">
-        <a href="#" class="group block">
-            <span class="font-serif text-xl tracking-widest leading-none text-accent">DAISEN<br class="hidden md:block"><span class="text-ink"> UMIHOTARU</span></span>
-            <span class="text-[10px] font-sans tracking-widest mt-1 hidden md:block opacity-70 group-hover:opacity-100 transition-opacity">MIKURIYA, TOTTORI</span>
-        </a>
-
-        <div class="hidden xl:flex items-center gap-8">
-            <nav class="flex gap-5">
-                <a href="#story" class="text-xs font-sans tracking-[0.1em] whitespace-nowrap text-accent hover:text-accent transition-colors">About</a>
-                <a href="#Room" class="text-xs font-sans tracking-[0.1em] whitespace-nowrap hover:text-accent transition-colors">Room & Facilities</a>
-                <a href="#experience" class="text-xs font-sans tracking-[0.1em] whitespace-nowrap hover:text-accent transition-colors">Things to Do</a>
-                <a href="#reviews" class="text-xs font-sans tracking-[0.1em] whitespace-nowrap hover:text-accent transition-colors">Reviews</a>
-                <a href="#faq" class="text-xs font-sans tracking-[0.1em] whitespace-nowrap hover:text-accent transition-colors">Q&A</a>
-                <a href="plan.en.html" class="text-xs font-sans tracking-[0.1em] whitespace-nowrap hover:text-accent transition-colors">Rates & Booking</a>
-                <a href="access.en.html" class="text-xs font-sans tracking-[0.1em] whitespace-nowrap hover:text-accent transition-colors">Access</a>
-                <a href="area-guide.en.html" class="text-xs font-sans tracking-[0.1em] whitespace-nowrap hover:text-accent transition-colors">Area Guide</a>
-            </nav>
-
-            <div class="flex gap-2 text-xs font-serif tracking-widest">
-                <span class="text-ink border-b border-ink">EN</span>
-                <span class="text-ink/30">/</span>
-                <a href="index.kr.html" class="text-ink/50 hover:text-accent transition-colors">KR</a>
-                <span class="text-ink/30">/</span>
-                <a href="index.html" class="text-ink/50 hover:text-accent transition-colors">JP</a>
-            </div>
-
-            <a onclick="gtag('event', 'reserve_button_click', {language: 'en'});" href="https://airhost124545.airhost.co/en/houses/807014" target="_blank" rel="noopener noreferrer" class="bg-ocean text-white px-6 py-2 text-xs font-serif tracking-[0.2em] whitespace-nowrap hover:bg-ink transition-all duration-300 shadow-sm hover:shadow-md rounded-sm">
-                RESERVE
-            </a>
-        </div>
-
-        <button id="mobile-menu-btn" class="xl:hidden text-ink p-1" aria-label="Open menu">
-            <i data-lucide="menu" class="w-6 h-6"></i>
-        </button>
-    </header>
-
-    <main id="main-content">
-        <section class="relative w-full h-screen overflow-hidden flex items-center justify-center bg-charcoal">
-            <div class="absolute inset-0 w-full h-full">
-                <picture>
-                    <source srcset="assets/images/fv.webp" type="image/webp">
-                    <img src="assets/images/fv.webp" alt="View of the Sea of Japan through the window at DAISEN UMIHOTARU" class="w-full h-full object-cover object-[30%_0%] md:object-[50%_0%] opacity-90" id="hero-img" width="1920" height="1080" fetchpriority="high">
-                </picture>
-                <div class="absolute inset-0 bg-gradient-to-b from-white/20 via-transparent to-white/30 mix-blend-overlay"></div>
-            </div>
-            
-            <div class="relative z-10 text-center text-white px-4">
-                <p class="hidden md:block font-sans text-[11px] tracking-[0.35em] uppercase mb-6 opacity-85 drop-shadow-md" id="hero-sub">Private Villa &middot; Mikuriya, Tottori</p>
-                <h1 class="drop-shadow-md" id="hero-title">
-                    <span class="block font-serif text-3xl md:text-6xl lg:text-7xl tracking-[0.1em] leading-none">DAISEN UMIHOTARU</span>
-                    <span class="block font-mincho font-normal mt-5 md:mt-7 tracking-wider text-base md:text-2xl opacity-95">
-                        <span class="md:hidden">Stay Listening to the Waves</span>
-                        <span class="hidden md:inline">A Private Villa in Tottori Daisen &mdash; Stay Listening to the Waves</span>
-                    </span>
-                </h1>
-                <p class="hidden md:block mt-8 font-sans text-sm tracking-[0.12em] drop-shadow-md">One Group Per Day<span class="mx-3 opacity-60">/</span>Up to 14 Guests<span class="mx-3 opacity-60">/</span>Ocean-View Bedroom & Bath</p>
-                <div class="hidden md:flex mt-8 flex-col sm:flex-row justify-center items-center gap-3">
-                    <a onclick="gtag('event', 'reserve_button_click', {language: 'en'});" href="https://airhost124545.airhost.co/en/houses/807014" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto bg-ocean text-white px-8 py-3.5 text-sm font-serif tracking-[0.2em] hover:bg-ink transition-all duration-300 shadow-md hover:shadow-lg rounded-sm">Check Availability</a>
-                </div>
-            </div>
-        </section>
-
-        <section id="story" class="py-32 md:py-48 px-6 md:px-24 max-w-screen-2xl mx-auto relative">
-
-            <div class="flex flex-col md:flex-row justify-between items-start gap-20">
-                <div class="md:w-1/3 md:sticky md:top-32">
-                    <h2 class="font-serif text-4xl md:text-5xl text-ink mb-8">Concept</h2>
-                    <div class="w-16 h-[1px] bg-stone mb-8"></div>
-                    <p class="font-mincho text-lg leading-loose text-ink text-anim">
-                        An unreserved time,<br>
-                        Life by the sea etched in memory.
-                    </p>
-                </div>
-
-                <div class="md:w-1/2 space-y-24">
-                    <div>
-                        <p class="font-mincho text-base leading-loose text-ink/80 text-justify text-anim">
-                            Mikuriya, Daisen Town, Tottori Prefecture.<br>
-                            In this port town, there stands a quiet house.<br>
-                            It is a private villa limited to one group per day.<br>
-                            Open the door, and the sea breeze and the sound of waves wash away the hustle and bustle of daily life.
-                        </p>
-                    </div>
-                    
-                    <div class="reveal-img-container aspect-[3/2]">
-                        <img src="assets/images/view.webp" alt="Ocean view from the living room" loading="lazy" class="reveal-img" width="1200" height="800">
-                    </div>
-
-                    <div>
-                        <p class="font-mincho text-base leading-loose text-ink/80 text-justify text-anim">
-                            A trip gathering with family and friends, a gentle time with loved ones.<br>
-                            In this spacious house that accommodates up to 14 people, even if children's laughter echoes, you don't need to worry about anyone.<br>
-                            Two staircases, maze-like rooms, and an ocean view filling the window.<br>
-                            Experience a journey to "live" in this town with your loved ones.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="Room" class="bg-gradient-to-b from-sand to-charcoal text-ink py-32 px-6 md:px-12 overflow-hidden">
-            <div class="max-w-screen-2xl mx-auto mb-20 flex items-end justify-between">
-                <div>
-                    <h2 class="font-serif text-4xl md:text-5xl text-ink">Rooms</h2>
-                    <p class="font-mincho text-lg leading-loose text-ink mt-4">Spacious area for up to 14 guests</p>
-                </div>
-            </div>
-
-            <div class="grid grid-cols-12 gap-y-24 md:gap-x-8 max-w-screen-2xl mx-auto">
-                
-                <div class="col-span-12 md:col-span-7 relative">
-                    <div class="reveal-img-container aspect-[16/10]">
-                        <img src="assets/images/living.webp" alt="Living room and play room" loading="lazy" class="reveal-img" width="1200" height="750">
-                    </div>
-                    <div class="mt-6 pl-4 border-l-2 border-stone max-w-xl">
-                        <h4 class="font-serif text-2xl mb-2 text-ink">Living & Play</h4>
-                        <p class="font-mincho text-base text-ink/80 leading-loose">
-                            The open living room overlooking the sea is the center where everyone gathers.
-                            In the playroom on the 2nd floor, enjoy heated table tennis matches or play instruments.
-                            A space filled with smiles where you won't get bored even on rainy days.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="hidden md:block col-span-5"></div>
-
-                <div class="hidden md:block col-span-4"></div>
-                <div class="col-span-12 md:col-span-8 relative mt-12 md:mt-0">
-                    <div class="reveal-img-container aspect-[16/9]">
-                        <img src="assets/images/kitchen.webp" alt="Full kitchen and dining" loading="lazy" class="reveal-img" width="1200" height="675">
-                    </div>
-                    <div class="mt-6 pl-4 border-l-2 border-stone max-w-xl">
-                        <h4 class="font-serif text-2xl mb-2 text-ink">Kitchen & Patio</h4>
-                        <p class="font-mincho text-base text-ink/80 leading-loose">
-                            A full kitchen where you can freely cook fresh ingredients from Daisen.
-                            The patio is also equipped with a BBQ grill.
-                            Spend irreplaceable time cooking and eating together.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="col-span-12 md:col-span-6 mt-12 md:mt-0">
-                    <div class="reveal-img-container aspect-square shadow-md">
-                        <img src="assets/images/bath.webp" alt="Ocean view bath" loading="lazy" class="reveal-img" width="800" height="800">
-                    </div>
-                    <div class="mt-6 pl-4 border-l-2 border-stone">
-                        <h4 class="font-serif text-2xl mb-2 text-ink">Ocean Bath</h4>
-                        <p class="font-mincho text-base text-ink/70">Bath time bathed in the sunset. Spacious enough to enter with children.</p>
-                    </div>
-                </div>
-                <div class="col-span-12 md:col-span-6 mt-12 md:mt-24">
-                    <div class="reveal-img-container aspect-[4/5]">
-                        <img src="assets/images/bedroom.webp" alt="Bedroom" loading="lazy" class="reveal-img" width="800" height="1000">
-                    </div>
-                    <div class="mt-6 pl-4 border-l-2 border-stone">
-                        <h4 class="font-serif text-2xl mb-2 text-ink">Bedrooms</h4>
-                        <p class="font-mincho text-base text-ink/70">Multiple bedrooms to ensure privacy. Safe layout for large groups.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="floorplan" class="py-24 bg-white/50">
-            <div class="max-w-4xl mx-auto px-6 text-center">
-                 <h2 class="font-mincho text-3xl text-ink mb-4">Floor Plan</h2>
-                 <p class="font-sans text-sm text-ink/60 tracking-widest mb-12">Max 14 Guests</p>
-                 <div class="border border-ink/10 bg-white p-4 md:p-8">
-                     <img src="assets/images/floor-plan.webp" alt="Floor plan" loading="lazy" class="w-full h-auto" width="1200" height="800">
-                 </div>
-            </div>
-        </section>
-
-        <section id="facilities" class="py-32 px-6 md:px-24 max-w-screen-xl mx-auto">
-            <div class="text-center mb-20">
-                <h2 class="font-mincho text-3xl md:text-4xl text-ink">Amenities</h2>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
-                <div class="border-t border-ink/15 pt-6">
-                    <h4 class="font-mincho text-xl font-bold mb-4 text-ink">Kitchen</h4>
-                    <p class="text-sm leading-loose text-ink/80 font-sans">
-                        Rice cooker, IH stove, Refrigerator, Microwave, Coffee machine, Cooking utensils, Tableware (for large groups), IH tabletop stove, Earthen pot.<br>
-                        <span class="text-xs text-ink/60">*Seasonings provided are only salt, pepper, and salad oil.<br>*Please wash the cookware and tableware and put them back after use.</span>
-                    </p>
-                </div>
-
-                <div class="border-t border-ink/15 pt-6">
-                    <h4 class="font-mincho text-xl font-bold mb-4 text-ink">Bath & Toiletries</h4>
-                    <p class="text-sm leading-loose text-ink/80 font-sans">
-                        Bath towels, Face towels, Toothbrushes, Shampoo, Conditioner, Body soap, Hair dryer.<br>
-                        <span class="text-xs text-ink/60">*Please bring your own pajamas and razors for environmental reasons.</span>
-                    </p>
-                </div>
-
-                <div class="border-t border-ink/15 pt-6">
-                    <h4 class="font-mincho text-xl font-bold mb-4 text-ink">BBQ</h4>
-                    <p class="text-sm leading-loose text-ink/80 font-sans">
-                        Three charcoal BBQ grills are free to use, with no advance reservation needed. Grills, grates, tongs, work gloves and a charcoal extinguisher are kept in the storage shed &mdash; bring one out to the courtyard whenever you like.<br>
-                        <span class="text-xs text-ink/60">*Please bring your own charcoal, fire starters, food, seasonings, paper plates and cups.<br>*After your BBQ, please wash the grate and put it back, just as you would the cookware and tableware (dish soap and a scrubbing brush are at the courtyard tap). Letting it burn a few extra minutes before the fire goes out loosens the residue, so it comes off easily.</span>
-                    </p>
-                </div>
-            </div>
-
-            <div class="mt-20">
-                <h3 class="font-serif text-xl text-ink/80 text-center mb-3">Days at This House, Captured by Our Guests</h3>
-                <p class="font-sans text-sm text-ink/60 text-center mb-10 max-w-xl mx-auto leading-loose">Photos taken by a family who actually stayed here. The sunset filling the windows, unhurried time together — a glimpse of everyday life at this house.</p>
-                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
-                    <div class="aspect-square rounded-sm overflow-hidden">
-                        <img src="assets/images/guest/guest-01.webp" alt="Sunset filling the bathroom window" loading="lazy" width="900" height="1200" class="w-full h-full object-cover">
-                    </div>
-                    <div class="aspect-square rounded-sm overflow-hidden">
-                        <img src="assets/images/guest/guest-03.webp" alt="The Mikuriya sea seen through the large window" loading="lazy" width="1200" height="900" class="w-full h-full object-cover object-right">
-                    </div>
-                    <div class="aspect-square rounded-sm overflow-hidden">
-                        <img src="assets/images/guest/guest-05.webp" alt="Bedroom with an ocean view" loading="lazy" width="900" height="1200" class="w-full h-full object-cover">
-                    </div>
-                    <div class="aspect-square rounded-sm overflow-hidden">
-                        <img src="assets/images/guest/guest-06.webp" alt="Japanese-Western room bathed in sunset light" loading="lazy" width="900" height="1200" class="w-full h-full object-cover">
-                    </div>
-                    <div class="aspect-square rounded-sm overflow-hidden">
-                        <img src="assets/images/guest/guest-08.webp" alt="Spacious living and dining area" loading="lazy" width="1200" height="900" class="w-full h-full object-cover">
-                    </div>
-                    <div class="aspect-square rounded-sm overflow-hidden">
-                        <img src="assets/images/guest/guest-09.webp" alt="Enjoying table tennis indoors" loading="lazy" width="900" height="1200" class="w-full h-full object-cover">
-                    </div>
-                    <div class="aspect-square rounded-sm overflow-hidden">
-                        <img src="assets/images/guest/guest-10.webp" alt="Playing the retro electone organ" loading="lazy" width="900" height="1200" class="w-full h-full object-cover">
-                    </div>
-                    <div class="aspect-square rounded-sm overflow-hidden">
-                        <img src="assets/images/guest/guest-11.webp" alt="A relaxing moment in the tatami room" loading="lazy" width="900" height="1200" class="w-full h-full object-cover">
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="experience" class="py-32 px-6 md:px-24 max-w-screen-xl mx-auto bg-charcoal/10">
-            <div class="text-center mb-24">
-                <h2 class="font-mincho text-3xl md:text-4xl text-ink">Experience in Mikuriya</h2>
-            </div>
-
-            <div class="space-y-12">
-                <div class="border-b border-ink/10 pb-12 flex flex-col md:flex-row justify-between items-start md:items-center gap-8">
-                    <div class="md:w-1/2">
-                        <h4 class="font-mincho text-2xl font-medium mb-2 text-ink">Fishing Gear Rental (Free)</h4>
-                        <p class="font-mincho text-base text-ink/80 leading-loose max-w-md">
-                            We lend <strong>fishing rods and buckets</strong> (one for seawater, one for your catch) <strong>free of charge</strong>, set up for sabiki fishing. They are kept in the same storage shed as the BBQ grills, so help yourself whenever you like during your stay. The Mikuriya Fishing Port is about a 10-minute walk away — grill your fresh catch on the BBQ for dinner.<br>
-                            <span class="text-ink/70 text-sm font-sans">※Consumables such as bait, sabiki rigs and bait cages are not provided — please buy your own at Komeri Hard &amp; Green Nawa (about a 3-minute drive). We recommend bringing scissors, a fish gripper, a cool box and ice as well｜No advance notice is needed</span>
-                        </p>
-                    </div>
-                    <div class="md:w-1/3 overflow-hidden h-48 w-full md:h-32 rounded-sm">
-                        <img src="assets/images/fishing-rental.webp" alt="Fishing rods and buckets lent free of charge at DAISEN UMIHOTARU" loading="lazy" class="w-full h-full object-cover" width="600" height="400">
-                    </div>
-                </div>
-
-                <div class="border-b border-ink/10 pb-12 flex flex-col md:flex-row justify-between items-start md:items-center gap-8">
-                    <div class="md:w-1/2">
-                        <h4 class="font-mincho text-2xl font-medium mb-2 text-ink">Indoor Activities</h4>
-                        <p class="font-mincho text-base text-ink/80 leading-loose max-w-md">
-                            Ping-pong, board games, Electone. We have prepared activities so you won't get bored even on rainy days. Children can spend time without getting tired of it.
-                        </p>
-                    </div>
-                    <div class="md:w-1/3 overflow-hidden h-48 w-full md:h-32 rounded-sm">
-                        <img src="assets/images/ping-pong.webp" alt="Ping pong" loading="lazy" class="w-full h-full object-cover" width="600" height="400">
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="dining" class="py-32 px-6 md:px-24 max-w-screen-xl mx-auto">
-            <div class="text-center mb-20">
-                <h2 class="font-mincho text-3xl md:text-4xl text-ink">Meals</h2>
-                <p class="font-mincho text-base text-ink/70 mt-6 max-w-2xl mx-auto leading-loose">For meals, you can cook or barbecue at the house, or walk to a nearby restaurant.</p>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-10">
-                <div class="group">
-                    <div class="reveal-img-container aspect-[4/3] mb-6">
-                        <!-- 仮画像。BBQ写真を後日ここへ差し替え予定 -->
-                        <img src="assets/images/kitchen.webp" alt="BBQ and self-catering in the courtyard" loading="lazy" width="800" height="600" class="reveal-img">
-                    </div>
-                    <h3 class="font-mincho text-xl text-ink mb-3">BBQ &amp; Self-Catering</h3>
-                    <p class="font-mincho text-sm text-ink/75 leading-loose">Gather around the courtyard BBQ grill over charcoal. Pick up the day's fish and vegetables at Mikuriya port or the roadside station, and the table becomes part of the trip. A full kitchen is ready for serious home cooking, too.</p>
-                </div>
-                <div class="group">
-                    <div class="reveal-img-container aspect-[4/3] mb-6">
-                        <img src="assets/images/mikuri-dinner.webp" alt="Dishes at MIKURI, a restaurant within walking distance" loading="lazy" width="800" height="600" class="reveal-img">
-                    </div>
-                    <h3 class="font-mincho text-xl text-ink mb-3">MIKURI — a Restaurant Nearby</h3>
-                    <p class="font-mincho text-sm text-ink/75 leading-loose">A short walk away, MIKURI builds its dishes on carefully chosen local ingredients. Perfect for a night on a longer stay, or when you'd rather not cook — a calm space to savor Daisen's harvest.</p>
-                </div>
-            </div>
-        </section>
-
-        <section class="py-24 px-6 md:px-24 max-w-screen-xl mx-auto">
-            <div class="text-center mb-16">
-                <h2 class="font-mincho text-3xl md:text-4xl text-ink">Through the Seasons</h2>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl mx-auto">
-                <div class="season-card">
-                    <img src="assets/images/view.webp" alt="Summer swimming and BBQ" loading="lazy" class="season-card-bg">
-                    <div class="season-card-content">
-                        <span class="text-xs tracking-[0.2em] uppercase opacity-70">Summer</span>
-                        <h3 class="font-mincho text-xl mt-1">Beach &amp; BBQ</h3>
-                        <p class="text-sm mt-2 opacity-85 leading-relaxed">The sea is right by the villa, and Kiryo Beach is an 8-minute drive away. After a swim, enjoy a BBQ in the courtyard.</p>
-                    </div>
-                </div>
-                <div class="season-card">
-                    <img src="assets/images/bath.webp" alt="Winter skiing and snow scenery" loading="lazy" class="season-card-bg">
-                    <div class="season-card-content">
-                        <span class="text-xs tracking-[0.2em] uppercase opacity-70">Winter</span>
-                        <h3 class="font-mincho text-xl mt-1">Skiing &amp; Snow Views</h3>
-                        <p class="text-sm mt-2 opacity-85 leading-relaxed">About 25 min by car to <a href="area-guide.en.html#ski" class="underline underline-offset-2">Daisen Mountain Resort</a>. Enjoy skiing by day and ocean snow views from the bath at night.</p>
-                    </div>
-                </div>
-                <div class="season-card">
-                    <img src="assets/images/local-food.webp" alt="Spring and autumn nature" loading="lazy" class="season-card-bg">
-                    <div class="season-card-content">
-                        <span class="text-xs tracking-[0.2em] uppercase opacity-70">Spring &amp; Autumn</span>
-                        <h3 class="font-mincho text-xl mt-1">Nature of Mt. Daisen</h3>
-                        <p class="text-sm mt-2 opacity-85 leading-relaxed">Cherry blossoms in spring, stunning autumn foliage. Ideal for hiking and exploring the Daisen area.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="reviews" class="py-32 px-6 md:px-24 max-w-screen-xl mx-auto bg-white/40">
-            <div class="text-center mb-20">
-                <h2 class="font-mincho text-3xl md:text-4xl text-ink">What Our Guests Say</h2>
-                <div class="flex items-center justify-center gap-2 mt-4">
-                    <div class="flex text-yellow-400">
-                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
-                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
-                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
-                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
-                        <i data-lucide="star" class="w-5 h-5 fill-current"></i>
-                    </div>
-                    <span class="text-ink/60 text-sm font-sans tracking-wider ml-1">5.0 / 5 (4 reviews)</span>
-                </div>
-                <div class="mt-8 flex flex-col items-center gap-3">
-                    <img src="assets/images/superhost-medal.png" alt="Airbnb Superhost medal (4 consecutive quarters)" width="400" height="564" class="w-20 h-auto" style="filter:drop-shadow(0 3px 5px rgba(0,0,0,.16))" loading="lazy">
-                    <div class="text-center leading-tight">
-                        <span class="block font-sans text-[10px] tracking-[0.18em] text-ink/60 uppercase">Airbnb Superhost</span>
-                        <span class="block font-mincho text-sm text-ink">Superhost for <span class="font-medium" style="color:#c8365f">4 consecutive quarters</span></span>
-                    </div>
-                </div>
-            </div>
-            <div class="review-carousel max-w-6xl mx-auto">
-                <button class="review-nav prev" aria-label="Previous review"><i data-lucide="chevron-left" class="w-5 h-5"></i></button>
-                <button class="review-nav next" aria-label="Next review"><i data-lucide="chevron-right" class="w-5 h-5"></i></button>
-                <div class="review-track">
-                    <div class="review-slide">
-                        <div class="bg-white p-8 border border-ink/10 rounded-sm relative flex flex-col h-full mx-2">
-                            <div class="mb-4 mt-2">
-                                <h4 class="font-mincho text-lg font-bold text-ink">"The ocean view from the bath was stunning!"</h4>
-                            </div>
-                            <div class="space-y-4 text-ink/80 text-sm leading-loose font-mincho flex-grow">
-                                <p>First time staying here. Very clean, spacious rooms, and an extremely comfortable stay! The ocean view from the bathroom was absolutely breathtaking! We'll definitely come back for fishing next time!</p>
-                            </div>
-                            <div class="mt-6 pt-4 border-t border-dashed border-stone flex justify-between items-center text-xs font-sans text-ink/60 tracking-wider">
-                                <span>Aug 2025 / Family with children</span>
-                                <span>via Airbnb</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="review-slide">
-                        <div class="bg-white p-8 border border-ink/10 rounded-sm relative flex flex-col h-full mx-2">
-                            <div class="mb-4 mt-2">
-                                <h4 class="font-mincho text-lg font-bold text-ink">"We had fun even indoors"</h4>
-                            </div>
-                            <div class="space-y-4 text-ink/80 text-sm leading-loose font-mincho flex-grow">
-                                <p>The weather wasn't great so we couldn't BBQ, but there's table tennis and games inside. Plenty of rooms and very spacious — great for 2-3 families together.</p>
-                            </div>
-                            <div class="mt-6 pt-4 border-t border-dashed border-stone flex justify-between items-center text-xs font-sans text-ink/60 tracking-wider">
-                                <span>Aug 2025 / 3 families, 10 guests</span>
-                                <span>via Airbnb</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="review-slide">
-                        <div class="bg-white p-8 border border-ink/10 rounded-sm relative flex flex-col h-full mx-2">
-                            <div class="mb-4 mt-2">
-                                <h4 class="font-mincho text-lg font-bold text-ink">"Just 10m from the beach"</h4>
-                            </div>
-                            <div class="space-y-4 text-ink/80 text-sm leading-loose font-mincho flex-grow">
-                                <p>One of the best accommodations I've ever seen. Spacious enough for 3 families, clean interior, just 10m from the beach, and the host was wonderful. Highly recommended.</p>
-                            </div>
-                            <div class="mt-6 pt-4 border-t border-dashed border-stone flex justify-between items-center text-xs font-sans text-ink/60 tracking-wider">
-                                <span>Sep 2025 / Group of 3 families</span>
-                                <span>via Airbnb</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="review-slide">
-                        <div class="bg-white p-8 border border-ink/10 rounded-sm relative flex flex-col h-full mx-2">
-                            <div class="mb-4 mt-2">
-                                <h4 class="font-mincho text-lg font-bold text-ink">"So huge we almost got lost!"</h4>
-                            </div>
-                            <div class="space-y-4 text-ink/80 text-sm leading-loose font-mincho flex-grow">
-                                <p>Amazing location with breathtaking views. The place was so spacious we almost got lost! Next time we'd love to stay two nights. Perfect for large groups!</p>
-                            </div>
-                            <div class="mt-6 pt-4 border-t border-dashed border-stone flex justify-between items-center text-xs font-sans text-ink/60 tracking-wider">
-                                <span>Aug 2025 / Family with children</span>
-                                <span>via Airbnb</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="review-dots" role="tablist" aria-label="Review navigation"></div>
-            </div>
-        </section>
-
-        <section id="faq" class="py-24 px-6 md:px-24 max-w-screen-xl mx-auto">
-             <div class="text-center mb-16">
-                <h2 class="font-mincho text-3xl md:text-4xl text-ink">FAQ</h2>
-            </div>
-            
-            <div class="faq-section max-w-3xl mx-auto">
-                <div class="faq-card">
-                    <button class="faq-question">
-                        Can we swim at the beach?
-                        <span class="faq-arrow"></span>
-                    </button>
-                    <div class="faq-answer">
-                        <div class="faq-content">
-                            <p>Yes! <a href="https://www.google.com/maps/search/%E6%9C%A8%E6%96%99%E6%B5%B7%E5%B2%B8+%E5%A4%A7%E5%B1%B1%E7%94%BA" target="_blank" rel="noopener noreferrer" class="text-accent hover:text-ocean underline">Kiryo Beach</a> is about an 8-minute drive from the villa. It's an unspoiled sandy beach loved by locals — no shops, just sand and sea. Depending on the time of day, it feels like your own private beach.</p>
-                            <p>The nearby Kiryo Observatory provides a convenient resting spot during beach play. At dusk, you can enjoy the iconic San'in scenery of squid fishing boats illuminating the sea with their lanterns.</p>
-                            <p>Showers are available at the beach, and you can also use the showers back at the villa.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="faq-card">
-                    <button class="faq-question">
-                        Is BBQ available?
-                        <span class="faq-arrow"></span>
-                    </button>
-                    <div class="faq-answer">
-                        <div class="faq-content">
-                            <p>Yes, you can enjoy a BBQ in the courtyard. Three charcoal grills are free to use, and no advance reservation is required.</p>
-                            <p>The grills, grates, tongs and charcoal extinguisher are kept in the storage shed. Simply bring one out to the courtyard when you want it, so you can decide based on the weather. Fresh local ingredients can be purchased at the nearby Mikuriya Port fish market or at the local supermarket just 3 minutes away by car.</p>
-                            <p class="faq-note">※Please bring your own charcoal, fire starters, food and seasonings; paper plates and cups are handy to bring as well.</p>
-                            <p class="faq-note">※As with the cookware and tableware, please wash the BBQ grate and put it back. Dish soap and a scrubbing brush are provided at the courtyard tap.</p>
-                            <p class="faq-note">※If you leave the grate over the fire for a few extra minutes before putting it out (with the lid closed, on grills that have one), the residue chars and lifts, so it comes away easily with just water.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="faq-card">
-                    <button class="faq-question">
-                        Is it suitable for families with children?
-                        <span class="faq-arrow"></span>
-                    </button>
-                    <div class="faq-answer">
-                        <div class="faq-content">
-                            <p>Absolutely! The villa accommodates up to 14 guests and features ping pong, board games, and an electric organ to keep children entertained.</p>
-                            <p>Children's rates: for groups of 5 or more, each additional elementary school child is ¥3,000 per night, and preschool children stay free.</p>
-                            <p>As a private whole-house rental, you can relax without worrying about other guests. Very popular with multi-family groups.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="faq-card">
-                    <button class="faq-question">
-                        Are there places to shop nearby?
-                        <span class="faq-arrow"></span>
-                    </button>
-                    <div class="faq-answer">
-                        <div class="faq-content">
-                            <p>Yes, there is a supermarket "M-Mart Nawa", a convenience store (Lawson), and a home center (Komeri) about 3 minutes away by car.</p>
-                            <p>Also, you can buy fresh local fish just caught at the direct sales depot in the nearby "Mikuriya Port" (closed Tuesdays).</p>
-                            <p>The villa is equipped with a refrigerator and a full kitchen, so please enjoy cooking with local ingredients.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="faq-card">
-                    <button class="faq-question">
-                        How do I access the Daisen ski resort?
-                        <span class="faq-arrow"></span>
-                    </button>
-                    <div class="faq-answer">
-                        <div class="faq-content">
-                            <p>From DAISEN UMIHOTARU to "Daisen Mountain Resort" (formerly Daisen White Resort) takes about 20-25 minutes by car.</p>
-                            <p>The specific route is to take the Sanin Expressway from Nawa IC and get off at Daisen IC. From there, head towards Daisenji and go straight on Prefectural Road 158. Locals use this same route.</p>
-                            <p class="faq-note">※In winter (Dec-Mar), there is a risk of snow and freezing, so please be sure to install snow tires or carry tire chains.</p>
-                            <p><a href="area-guide.en.html#ski" class="text-accent hover:text-ocean underline">Ski area season and prices →</a></p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="faq-card">
-                    <button class="faq-question">
-                        Are ski/snowboard rentals available?
-                        <span class="faq-arrow"></span>
-                    </button>
-                    <div class="faq-answer">
-                        <div class="faq-content">
-                            <p>We do not offer direct rentals at the accommodation, but there are several rental shops around the ski resort parking area (Daisenji area).</p>
-                            <p>Some shops carry the latest models, so you can come empty-handed and rent a full set of wear and gear.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="faq-card">
-                    <button class="faq-question">
-                        How do I get there from Osaka and the Kansai area?
-                        <span class="faq-arrow"></span>
-                    </button>
-                    <div class="faq-answer">
-                        <div class="faq-content">
-                            <p>It takes about 4 hours by car from Osaka. Take the Chugoku Expressway and the Yonago Expressway, then exit the Sanin Expressway at Nawa IC; the villa is about 3 minutes from there. It is about 3 hours from Kobe and about 2.5 hours from Okayama.</p>
-                            <p>By train, the villa is about a 3-minute walk from Nawa Station on the JR Sanin Main Line.</p>
-                            <p><a href="access.en.html" class="text-accent hover:text-ocean underline">See access details →</a></p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="faq-card">
-                    <button class="faq-question">
-                        How much does it cost to stay?
-                        <span class="faq-arrow"></span>
-                    </button>
-                    <div class="faq-answer">
-                        <div class="faq-content">
-                            <p>As a guide, rates per night start from ¥36,000 on weekdays and Sundays, from ¥55,000 on Saturdays and during long weekends, and from ¥70,000 during New Year, Golden Week and Obon. The rate is for the whole house.</p>
-                            <p>The rate covers up to 4 guests. From the 5th guest, an additional ¥7,000 per adult or ¥3,000 per elementary school child applies per night. Preschool children stay free.</p>
-                            <p>Rates vary by number of guests, day of the week and season, so please check the latest rates on our <a href="https://airhost124545.airhost.co/en/houses/807014" target="_blank" rel="noopener noreferrer" class="text-accent hover:text-ocean font-bold">official booking page</a>. Booking directly gives you our best rate.</p>
-                            <p><a href="plan.en.html" class="text-accent hover:text-ocean underline">See rates and details →</a></p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="faq-card">
-                    <button class="faq-question">
-                        What are the check-in and check-out times?
-                        <span class="faq-arrow"></span>
-                    </button>
-                    <div class="faq-answer">
-                        <div class="faq-content">
-                            <p>Check-in is from 16:00 and check-out is by 10:00.</p>
-                            <p>Check-in is self-service. We will send you detailed instructions once your booking is confirmed.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="faq-card">
-                    <button class="faq-question">
-                        Is there parking?
-                        <span class="faq-arrow"></span>
-                    </button>
-                    <div class="faq-answer">
-                        <div class="faq-content">
-                            <p>Yes, free parking for 4 cars is available right next to the building. Please contact us if you are coming with a large vehicle.</p>
-                            <p>The villa is about 3 minutes by car from Nawa IC on the Sanin Expressway.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="faq-card">
-                    <button class="faq-question">
-                        What is there to see and do nearby?
-                        <span class="faq-arrow"></span>
-                    </button>
-                    <div class="faq-answer">
-                        <div class="faq-content">
-                            <p>You can swim at Kiryo Beach (8 minutes by car), buy fresh local fish at Mikuriya Port (about 10 minutes on foot), and visit Daisenji Temple and Ogamiyama Shrine (25 minutes by car).</p>
-                            <p>In winter, you can ski at Daisen Mountain Resort (25 minutes by car) and take a day-use bath at Kaike Onsen (25 minutes by car). From spring to autumn, Daisen Makiba Milk no Sato is popular for its highland setting and soft-serve ice cream (closed in winter).</p>
-                            <p><a href="area-guide.en.html" class="text-accent hover:text-ocean underline">See the area guide →</a></p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="faq-card">
-                    <button class="faq-question">
-                        Are pets allowed?
-                        <span class="faq-arrow"></span>
-                    </button>
-                    <div class="faq-answer">
-                        <div class="faq-content">
-                            <p>We are sorry, but pets are not allowed.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="info" class="py-24 bg-charcoal text-ink">
-            <div class="max-w-screen-xl mx-auto px-6 md:px-12">
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-20">
-                    <div>
-                        <h2 class="font-serif text-3xl mb-12 text-ink">Information</h2>
-                        <dl class="space-y-8 font-sans text-sm tracking-wide">
-                            <div class="flex flex-col md:flex-row gap-4 md:gap-12 border-b border-stone/50 pb-8">
-                                <dt class="w-24 opacity-60">Address</dt>
-                                <dd>
-                                    824 Mikuriya, Daisen-cho, Saihaku-gun, Tottori 689-3211<br>
-                                    <a href="https://maps.app.goo.gl/UsVmGbPwS9Zrr1ua6" target="_blank" rel="noopener noreferrer" class="inline-block mt-2 text-accent hover:text-ocean transition-colors text-xs border-b border-accent hover:border-ocean pb-0.5">
-                                        Google Maps →
-                                    </a>
-                                </dd>
-                            </div>
-                            <div class="flex flex-col md:flex-row gap-4 md:gap-12 border-b border-stone/50 pb-8">
-                                <dt class="w-24 opacity-60">Access</dt>
-                                <dd>
-                                    [Car] Approx. 3 min from Sanin Expressway "Nawa IC" (Parking for 4 cars)<br>
-                                    [Train] Approx. 3 min walk from JR Sanin Main Line "Nawa Station"
-                                </dd>
-                            </div>
-                            <div class="flex flex-col md:flex-row gap-4 md:gap-12 border-b border-stone/50 pb-8">
-                                <dt class="w-24 opacity-60">Capacity</dt>
-                                <dd>Max 14 guests (1 group per day)</dd>
-                            </div>
-                            <div class="flex flex-col md:flex-row gap-4 md:gap-12 border-b border-stone/50 pb-8">
-                                <dt class="w-24 opacity-60">Award</dt>
-                                <dd>Airbnb Superhost (4 consecutive quarters)</dd>
-                            </div>
-                            <div class="flex flex-col md:flex-row gap-4 md:gap-12 border-b border-stone/50 pb-8">
-                                <dt class="w-24 opacity-60">Check In/Out</dt>
-                                <dd>16:00 / 10:00</dd>
-                            </div>
-                            <div class="flex flex-col md:flex-row gap-4 md:gap-12 border-b border-stone/50 pb-8">
-                                <dt class="w-24 opacity-60">Contact</dt>
-                                <dd>
-                                    <a href="mailto:umihotaru.daisen@gmail.com" class="hover:text-ocean transition-colors">
-                                        umihotaru.daisen@gmail.com
-                                    </a>
-                                </dd>
-                            </div>
-                        </dl>
-                    </div>
-
-                    <div class="flex flex-col justify-between">
-                        <div class="aspect-video w-full bg-white relative overflow-hidden shadow-lg rounded-sm">
-                            <iframe 
-                                src="https://maps.google.com/maps?q=%E9%B8%9F%E5%8F%96%E7%9C%8C%E8%A5%BF%E4%BC%AF%E9%83%A1%E5%A4%A7%E5%B1%B1%E7%94%BA%E5%BE%A1%E6%9D%A5%E5%B1%8B824&t=&z=15&ie=UTF8&iwloc=&output=embed" 
-                                width="100%" 
-                                height="100%" 
-                                style="border:0;" 
-                                allowfullscreen="" 
-                                loading="lazy" 
-                                class="absolute inset-0 w-full h-full"
-                                title="DAISEN UMIHOTARU Google Maps"
-                            ></iframe>
-                        </div>
-                        <div class="mt-12">
-                            <p class="font-mincho text-lg mb-6 text-ink/80">
-                                Check availability and rates<br>
-                                on the booking page.
-                            </p>
-                            <div class="space-y-4">
-                                <a onclick="gtag('event', 'reserve_button_click', {language: 'en'});" href="https://airhost124545.airhost.co/en/houses/807014" target="_blank" rel="noopener noreferrer" class="block w-full bg-ocean text-white text-center py-4 font-serif tracking-widest hover:bg-ink transition-colors duration-300 shadow-md hover:shadow-lg rounded-sm">
-                                    Book on Official Site
-                                </a>
-                                <div class="flex items-center justify-center gap-2 text-[11px] font-serif tracking-[0.25em] text-accent uppercase">
-                                    <span class="h-px w-6 bg-accent/40"></span>
-                                    <span>Best Rate Guaranteed</span>
-                                    <span class="h-px w-6 bg-accent/40"></span>
-                                </div>
-                                <p class="text-xs text-ink/60 font-sans leading-relaxed text-center">
-                                    Booking through our official site is the best deal.<br>
-                                    We pass the savings on commissions back to you.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <div id="mobile-cta" class="fixed bottom-0 left-0 w-full z-50 xl:hidden bg-white/95 backdrop-blur-md border-t border-stone/30 px-4 py-3 opacity-0 translate-y-full transition-all duration-300" role="complementary" aria-label="Booking bar">
-        <a onclick="gtag('event', 'reserve_button_click', {language: 'en'});" href="https://airhost124545.airhost.co/en/houses/807014" target="_blank" rel="noopener noreferrer" class="block w-full bg-ocean text-white text-center py-3 text-sm font-serif tracking-widest hover:bg-ink transition-colors rounded-sm shadow-sm">
-            Book on Official Site
-        </a>
-        <p class="text-[10px] text-ink/60 font-sans tracking-wider text-center mt-1">
-            Best Rate Guaranteed ／ Lowest Price on Official Site
-        </p>
-    </div>
-
-    <button id="back-to-top" aria-label="Back to top">
-        <i data-lucide="chevron-up" class="w-5 h-5"></i>
-    </button>
-
-        <footer class="bg-ink text-white/70 py-16 px-6 md:px-24">
-            <div class="max-w-screen-xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12">
-                <div>
-                    <h3 class="font-serif text-white text-lg tracking-[0.15em] mb-4">DAISEN UMIHOTARU</h3>
-                    <p class="text-sm leading-relaxed">824 Mikuriya, Daisen-cho, Saihaku-gun,<br>Tottori 689-3211, Japan</p>
-                    <p class="text-sm mt-3"><a href="mailto:umihotaru.daisen@gmail.com" class="hover:text-white transition-colors">umihotaru.daisen@gmail.com</a></p>
-                </div>
-                <div>
-                    <h4 class="font-sans text-xs tracking-[0.1em] text-white/90 mb-4">Navigation</h4>
-                    <nav class="flex flex-col gap-2 text-xs font-sans">
-                        <a href="#story" class="hover:text-white transition-colors">About</a>
-                        <a href="#Room" class="hover:text-white transition-colors">Room & Facilities</a>
-                        <a href="#experience" class="hover:text-white transition-colors">Things to Do</a>
-                        <a href="#reviews" class="hover:text-white transition-colors">Reviews</a>
-                        <a href="#faq" class="hover:text-white transition-colors">Q&A</a>
-                        <a href="plan.en.html" class="hover:text-white transition-colors">Rates & Booking</a>
-                        <a href="access.en.html" class="hover:text-white transition-colors">Access</a>
-                        <a href="area-guide.en.html" class="hover:text-white transition-colors">Area Guide</a>
-                    </nav>
-                </div>
-                <div>
-                    <h4 class="font-serif text-xs tracking-[0.2em] text-white/90 uppercase mb-4">Book</h4>
-                    <div class="flex items-center gap-2 text-[10px] font-serif tracking-[0.25em] text-stone uppercase mb-3">
-                        <span class="h-px w-4 bg-stone/40"></span>
-                        <span>Best Rate Guaranteed</span>
-                    </div>
-                    <p class="text-xs leading-relaxed opacity-70 font-sans mb-4">
-                        Booking through our official site<br>offers the best available rate.
-                    </p>
-                    <a onclick="gtag('event', 'reserve_button_click', {language: 'en'});" href="https://airhost124545.airhost.co/en/houses/807014" target="_blank" rel="noopener noreferrer" class="inline-block bg-ocean text-white px-5 py-2 text-xs font-serif tracking-widest hover:bg-ink transition-colors rounded-sm">
-                        Book on Official Site
-                    </a>
-                </div>
-            </div>
-            <div class="max-w-screen-xl mx-auto mt-12 pt-8 border-t border-white/10 flex justify-center items-center gap-4 text-xs">
-                <p>&copy; 2025–2026 DAISEN UMIHOTARU. All rights reserved. <span class="mx-2">|</span> <a href="privacy.en.html" class="underline hover:text-white">Privacy Policy</a></p>
-            </div>
-        </footer>
-
-    <script>
-        // Copy existing JS logic for lenis, gsap, mobile menu, and accordion here
-        document.addEventListener('DOMContentLoaded', function () {
-        if (typeof Lenis !== 'undefined') {
-            const lenis = new Lenis({
-                duration: 1.2,
-                easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
-                direction: 'vertical',
-                gestureDirection: 'vertical',
-                smooth: true,
-                mouseMultiplier: 1,
-                smoothTouch: false,
-                touchMultiplier: 2,
-            });
-            function raf(time) {
-                lenis.raf(time);
-                requestAnimationFrame(raf);
-            }
-            requestAnimationFrame(raf);
-        }
-
-        if (typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined') {
-            gsap.registerPlugin(ScrollTrigger);
-            gsap.set(["#hero-sub", "#hero-title"], { opacity: 0, y: 40 });
-            const tl = gsap.timeline();
-            tl.to("#hero-img", { scale: 1, duration: 2, ease: "power2.out" }, "0.5")
-              .to(["#hero-logo-container", "#hero-title", "#hero-sub"], { y: 0, opacity: 1, stagger: 0.2, duration: 1.2, ease: "power3.out" }, "-=1.5");
-            const revealContainers = document.querySelectorAll(".reveal-img-container");
-            revealContainers.forEach((container) => {
-                const img = container.querySelector("img");
-                if (img) {
-                    gsap.to(img, {
-                        scale: 1, ease: "none",
-                        scrollTrigger: { trigger: container, start: "top bottom", end: "bottom top", scrub: true }
-                    });
-                }
-            });
-            const textElements = document.querySelectorAll(".text-anim");
-            textElements.forEach(text => {
-                gsap.from(text, {
-                    y: 30, opacity: 0, duration: 1.2, ease: "power3.out",
-                    scrollTrigger: { trigger: text, start: "top 85%", toggleActions: "play none none reverse" }
-                });
-            });
-        }
-        
-        // フォールバック: RAF/gsapが止まってもヒーロー文言を必ず表示する（P0-1安全ネット）
-        setTimeout(function () {
-            ['hero-sub', 'hero-title', 'hero-logo-container'].forEach(function (id) {
-                var el = document.getElementById(id);
-                if (el) { el.style.opacity = '1'; el.style.transform = 'none'; }
-            });
-        }, 2600);
-        });
-
-        document.addEventListener('DOMContentLoaded', () => {
-            if (typeof lucide !== 'undefined') { lucide.createIcons(); }
-        });
-
-        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-        const mobileMenuClose = document.getElementById('mobile-menu-close');
-        const mobileMenu = document.getElementById('mobile-menu');
-        const mobileLinks = document.querySelectorAll('.mobile-link');
-        function toggleMenu(show) {
-            if (show) {
-                mobileMenu.classList.remove('pointer-events-none');
-                gsap.to(mobileMenu, { opacity: 1, duration: 0.5, ease: "power2.out" });
-            } else {
-                gsap.to(mobileMenu, { opacity: 0, duration: 0.5, ease: "power2.in", onComplete: () => { mobileMenu.classList.add('pointer-events-none'); }});
-            }
-        }
-        if (mobileMenuBtn) { mobileMenuBtn.addEventListener('click', () => toggleMenu(true)); }
-        if (mobileMenuClose) { mobileMenuClose.addEventListener('click', () => toggleMenu(false)); }
-        mobileLinks.forEach(link => { link.addEventListener('click', () => toggleMenu(false)); });
-
-        // Back to Top & Mobile CTA
-        const backToTop = document.getElementById('back-to-top');
-        const mobileCta = document.getElementById('mobile-cta');
-        if (backToTop || mobileCta) {
-            window.addEventListener('scroll', () => {
-                const scrolled = window.scrollY > 120;
-                if (backToTop) backToTop.classList.toggle('visible', scrolled);
-                if (mobileCta) {
-                    if (scrolled) {
-                        mobileCta.style.opacity = '1';
-                        mobileCta.style.transform = 'translateY(0)';
-                    } else {
-                        mobileCta.style.opacity = '0';
-                        mobileCta.style.transform = 'translateY(100%)';
-                    }
-                }
-            });
-            if (backToTop) {
-                backToTop.addEventListener('click', () => {
-                    window.scrollTo({ top: 0, behavior: 'smooth' });
-                });
-            }
-        }
-
-        document.addEventListener('DOMContentLoaded', function() {
-            const questions = document.querySelectorAll('.faq-question');
-            questions.forEach((question, i) => {
-                const answer = question.nextElementSibling;
-                const answerId = 'faq-answer-' + i;
-                answer.id = answerId;
-                question.setAttribute('aria-expanded', 'false');
-                question.setAttribute('aria-controls', answerId);
-                answer.setAttribute('role', 'region');
-                question.addEventListener('click', () => {
-                    question.classList.toggle('active');
-                    if (question.classList.contains('active')) {
-                        question.setAttribute('aria-expanded', 'true');
-                        answer.style.maxHeight = answer.scrollHeight + "px";
-                        answer.style.borderTop = "1px solid #f0f0f0";
-                    } else {
-                        question.setAttribute('aria-expanded', 'false');
-                        answer.style.maxHeight = null;
-                        answer.style.borderTop = "1px solid transparent";
-                    }
-                });
-            });
-        });
-        // Season cards GSAP animation
-        if (typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined') {
-            gsap.utils.toArray('.season-card').forEach((card, i) => {
-                gsap.from(card, {
-                    y: 60, opacity: 0, duration: 0.8,
-                    delay: i * 0.15, ease: "power3.out",
-                    scrollTrigger: { trigger: card, start: "top 85%" }
-                });
-            });
-        }
-
-        // Review Carousel
-        (() => {
-            const track = document.querySelector('.review-track');
-            const slides = document.querySelectorAll('.review-slide');
-            const dotsContainer = document.querySelector('.review-dots');
-            const prevBtn = document.querySelector('.review-nav.prev');
-            const nextBtn = document.querySelector('.review-nav.next');
-            if (!track || slides.length === 0) return;
-            let current = 0;
-            let perView = window.innerWidth >= 768 ? 2 : 1;
-            const total = slides.length;
-            let pageCount = Math.ceil(total / perView);
-            let autoTimer;
-            function buildDots() {
-                dotsContainer.innerHTML = '';
-                for (let i = 0; i < pageCount; i++) {
-                    const dot = document.createElement('button');
-                    dot.className = 'review-dot' + (i === 0 ? ' active' : '');
-                    dot.setAttribute('aria-label', 'Review ' + (i + 1));
-                    dot.addEventListener('click', () => goTo(i));
-                    dotsContainer.appendChild(dot);
-                }
-            }
-            function goTo(index) {
-                current = Math.max(0, Math.min(index, pageCount - 1));
-                const pct = (current * (100 / perView)) * perView;
-                track.style.transform = 'translateX(-' + pct + '%)';
-                dotsContainer.querySelectorAll('.review-dot').forEach((d, i) => { d.classList.toggle('active', i === current); });
-                resetAuto();
-            }
-            function next() { goTo(current >= pageCount - 1 ? 0 : current + 1); }
-            function prev() { goTo(current <= 0 ? pageCount - 1 : current - 1); }
-            function resetAuto() { clearInterval(autoTimer); autoTimer = setInterval(next, 5000); }
-            prevBtn.addEventListener('click', prev);
-            nextBtn.addEventListener('click', next);
-            let startX = 0, isDragging = false;
-            track.addEventListener('touchstart', e => { startX = e.touches[0].clientX; isDragging = true; }, { passive: true });
-            track.addEventListener('touchend', e => { if (!isDragging) return; const diff = e.changedTouches[0].clientX - startX; if (Math.abs(diff) > 50) { diff < 0 ? next() : prev(); } isDragging = false; }, { passive: true });
-            window.addEventListener('resize', () => { const nv = window.innerWidth >= 768 ? 2 : 1; if (nv !== perView) { perView = nv; pageCount = Math.ceil(total / perView); if (current >= pageCount) current = pageCount - 1; buildDots(); goTo(current); } });
-            buildDots();
-            resetAuto();
-        })();
-    </script>
-</body>
-</html>
+<section id="reviews" class="voice"><div class="vh"><h2>What our guests say</h2><p>Rated 5.0 on Airbnb (4 reviews). Airbnb Superhost for 4 consecutive quarters.</p></div><div class="quotes"><blockquote><h3>“The ocean view from the bath was stunning!”</h3><p>First time staying here. Very clean, spacious rooms, and an extremely comfortable stay! The ocean view from the bathroom was absolutely breathtaking! We'll definitely come back for fishing next time!</p><footer>Aug 2025, Family with children</footer></blockquote><blockquote><h3>“We had fun even indoors”</h3><p>The weather wasn't great so we couldn't BBQ, but there's table tennis and games inside. Plenty of rooms and very spacious — great for 2-3 families together.</p><footer>Aug 2025, 3 families, 10 guests</footer></blockquote><blockquote><h3>“Just 10m from the beach”</h3><p>One of the best accommodations I've ever seen. Spacious enough for 3 families, clean interior, just 10m from the beach, and the host was wonderful. Highly recommended.</p><footer>Sep 2025, Group of 3 families</footer></blockquote><blockquote><h3>“So huge we almost got lost!”</h3><p>Amazing location with breathtaking views. The place was so spacious we almost got lost! Next time we'd love to stay two nights. Perfect for large groups!</p><footer>Aug 2025, Family with children</footer></blockquote></div></section>
+<section id="faq" class="faq"><h2>FAQ</h2><div><details><summary>Can we swim at the beach?</summary><div><p>Yes! <a href="https://www.google.com/maps/search/%E6%9C%A8%E6%96%99%E6%B5%B7%E5%B2%B8+%E5%A4%A7%E5%B1%B1%E7%94%BA" target="_blank" rel="noopener noreferrer">Kiryo Beach</a> is about an 8-minute drive from the villa. It's an unspoiled sandy beach loved by locals — no shops, just sand and sea. Depending on the time of day, it feels like your own private beach.</p> <p>The nearby Kiryo Observatory provides a convenient resting spot during beach play. At dusk, you can enjoy the iconic San'in scenery of squid fishing boats illuminating the sea with their lanterns.</p> <p>Showers are available at the beach, and you can also use the showers back at the villa.</p></div></details>
+<details><summary>Is BBQ available?</summary><div><p>Yes, you can enjoy a BBQ in the courtyard. Three charcoal grills are free to use, and no advance reservation is required.</p> <p>The grills, grates, tongs and charcoal extinguisher are kept in the storage shed. Simply bring one out to the courtyard when you want it, so you can decide based on the weather. Fresh local ingredients can be purchased at the nearby Mikuriya Port fish market or at the local supermarket just 3 minutes away by car.</p> <p>※Please bring your own charcoal, fire starters, food and seasonings; paper plates and cups are handy to bring as well.</p> <p>※As with the cookware and tableware, please wash the BBQ grate and put it back. Dish soap and a scrubbing brush are provided at the courtyard tap.</p> <p>※If you leave the grate over the fire for a few extra minutes before putting it out (with the lid closed, on grills that have one), the residue chars and lifts, so it comes away easily with just water.</p></div></details>
+<details><summary>Is it suitable for families with children?</summary><div><p>Absolutely! The villa accommodates up to 14 guests and features ping pong, board games, and an electric organ to keep children entertained.</p> <p>Children's rates: for groups of 5 or more, each additional elementary school child is ¥3,000 per night, and preschool children stay free.</p> <p>As a private whole-house rental, you can relax without worrying about other guests. Very popular with multi-family groups.</p></div></details>
+<details><summary>Are there places to shop nearby?</summary><div><p>Yes, there is a supermarket "M-Mart Nawa", a convenience store (Lawson), and a home center (Komeri) about 3 minutes away by car.</p> <p>Also, you can buy fresh local fish just caught at the direct sales depot in the nearby "Mikuriya Port" (closed Tuesdays).</p> <p>The villa is equipped with a refrigerator and a full kitchen, so please enjoy cooking with local ingredients.</p></div></details>
+<details><summary>How do I access the Daisen ski resort?</summary><div><p>From DAISEN UMIHOTARU to "Daisen Mountain Resort" (formerly Daisen White Resort) takes about 20-25 minutes by car.</p> <p>The specific route is to take the Sanin Expressway from Nawa IC and get off at Daisen IC. From there, head towards Daisenji and go straight on Prefectural Road 158. Locals use this same route.</p> <p>※In winter (Dec-Mar), there is a risk of snow and freezing, so please be sure to install snow tires or carry tire chains.</p> <p><a href="area-guide.en.html#ski">Ski area season and prices</a></p></div></details>
+<details><summary>Are ski/snowboard rentals available?</summary><div><p>We do not offer direct rentals at the accommodation, but there are several rental shops around the ski resort parking area (Daisenji area).</p> <p>Some shops carry the latest models, so you can come empty-handed and rent a full set of wear and gear.</p></div></details>
+<details><summary>How do I get there from Osaka and the Kansai area?</summary><div><p>It takes about 4 hours by car from Osaka. Take the Chugoku Expressway and the Yonago Expressway, then exit the Sanin Expressway at Nawa IC; the villa is about 3 minutes from there. It is about 3.5 hours from Kobe and about 2.5 hours from Okayama.</p> <p>By train, the villa is about a 3-minute walk from Nawa Station on the JR Sanin Main Line.</p> <p><a href="access.en.html">See access details</a></p></div></details>
+<details><summary>How much does it cost to stay?</summary><div><p>As a guide, rates per night start from ¥36,000 on weekdays and Sundays, from ¥55,000 on Saturdays and during long weekends, and from ¥70,000 during New Year, Golden Week and Obon. The rate is for the whole house.</p> <p>The rate covers up to 4 guests. From the 5th guest, an additional ¥7,000 per adult or ¥3,000 per elementary school child applies per night. Preschool children stay free.</p> <p>Rates vary by number of guests, day of the week and season, so please check the latest rates on our <a href="https://airhost124545.airhost.co/en/houses/807014" target="_blank" rel="noopener noreferrer">official booking page</a>. Booking directly gives you our best rate.</p> <p><a href="plan.en.html">See rates and details</a></p></div></details>
+<details><summary>What are the check-in and check-out times?</summary><div><p>Check-in is from 16:00 and check-out is by 10:00.</p> <p>Check-in is self-service. We will send you detailed instructions once your booking is confirmed.</p></div></details>
+<details><summary>Is there parking?</summary><div><p>Yes, free parking for 4 cars is available right next to the building. Please contact us if you are coming with a large vehicle.</p> <p>The villa is about 3 minutes by car from Nawa IC on the Sanin Expressway.</p></div></details>
+<details><summary>What is there to see and do nearby?</summary><div><p>You can swim at Kiryo Beach (8 minutes by car), buy fresh local fish at Mikuriya Port (about 10 minutes on foot), and visit Daisenji Temple and Ogamiyama Shrine (25 minutes by car).</p> <p>In winter, you can ski at Daisen Mountain Resort (25 minutes by car) and take a day-use bath at Kaike Onsen (25 minutes by car). From spring to autumn, Daisen Makiba Milk no Sato is popular for its highland setting and soft-serve ice cream (closed in winter).</p> <p><a href="area-guide.en.html">See the area guide</a></p></div></details>
+<details><summary>Are pets allowed?</summary><div><p>We are sorry, but pets are not allowed.</p></div></details></div></section>
+<section class="info"><h2>Information</h2><dl><div><dt>Address</dt><dd>824 Mikuriya, Daisen-cho, Saihaku-gun, Tottori 689-3211<br><a href="https://maps.app.goo.gl/UsVmGbPwS9Zrr1ua6" target="_blank" rel="noopener noreferrer">Open in Google Maps</a></dd></div><div><dt>Access</dt><dd>About 3 min by car from Nawa IC on the San’in Expressway (parking for 4 cars)<br>About 3 min on foot from Nawa Station on the JR San’in Main Line</dd></div><div><dt>Check-in / out</dt><dd>16:00 / 10:00</dd></div><div><dt>Capacity</dt><dd>Up to 14 guests (1 group per day)</dd></div><div><dt>Contact</dt><dd><a href="mailto:umihotaru.daisen@gmail.com">umihotaru.daisen@gmail.com</a></dd></div></dl></section>
+<section class="last"><div><h2>Check availability and rates</h2><p>Booking through our official site gives you the best rate. We pass the savings on commissions back to you.</p><a class="btn" href="https://airhost124545.airhost.co/en/houses/807014" target="_blank" rel="noopener noreferrer" onclick="gtag('event', 'reserve_button_click', {language: 'en'});">Book on Official Site</a></div></section>
+</main>
+<footer class="foot"><a class="logo" href="index.en.html">DAISEN UMIHOTARU</a><nav><a href="#story">About</a><a href="#Room">Rooms</a><a href="#experience">Things to Do</a><a href="#reviews">Reviews</a><a href="#faq">Q&amp;A</a><a href="plan.en.html">Rates</a><a href="access.en.html">Access</a><a href="area-guide.en.html">Area Guide</a></nav><p>© 2025–2026 DAISEN UMIHOTARU. All rights reserved.　<a href="privacy.en.html">Privacy Policy</a></p></footer>
+<div class="cta"><a class="btn" href="https://airhost124545.airhost.co/en/houses/807014" target="_blank" rel="noopener noreferrer" onclick="gtag('event', 'reserve_button_click', {language: 'en'});">Book on Official Site</a></div>
+<script>
+{
+const m=document.querySelector('.menu');m.addEventListener('click',e=>{if(e.target.closest('a'))m.open=false});
+const at=[...document.querySelectorAll('[data-at]')],marks=[...document.querySelectorAll('.side [data-room],.bar [data-room]')];
+const set=r=>marks.forEach(m=>m.classList.toggle('here',m.dataset.room===r||(r==='shinshitsu'&&/^bed/.test(m.dataset.room))||(r==='nikai'&&m.dataset.room==='terrace')));
+let now='';const see=()=>{const y=innerHeight*.45;let c=at[0];for(const s of at)if(s.getBoundingClientRect().top<y)c=s;if(c.dataset.at!==now){now=c.dataset.at;set(now)}document.querySelector('.cta').classList.toggle('on',scrollY>innerHeight*.6)};
+addEventListener('scroll',see,{passive:true});addEventListener('resize',see);see();
+}
+</script>
+</body></html>

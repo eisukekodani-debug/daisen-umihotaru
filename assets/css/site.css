@@ -1,0 +1,282 @@
+:root{--ink:#1d2530;--gate:#0b7488;--wall:#e9eded;--line:#1d2530;--disp:"Zen Antique","Hiragino Mincho ProN",serif;--body:"BIZ UDPGothic","Hiragino Sans",sans-serif;--gut:clamp(20px,4vw,56px)}
+:root:lang(ko){--disp:"Song Myung","Zen Antique","Apple SD Gothic Neo",serif;--body:"IBM Plex Sans KR","Apple SD Gothic Neo",sans-serif}
+:root:lang(en){--body:"Cabin","Helvetica Neue",sans-serif}
+:root:lang(en) body{line-height:1.7;font-size:17px}
+:root:lang(ko) body{word-break:keep-all}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:68px}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.9 var(--body);overflow-x:clip}
+img,svg{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:.25em}
+h1,h2,h3{font-family:var(--disp);font-weight:400;line-height:1.35;margin:0;word-break:auto-phrase;text-wrap:balance}
+h2{font-size:clamp(28px,3.4vw,44px)}
+h3{font-size:22px}
+p{margin:0 0 1em}
+p,dd,li,figcaption,.faq div{word-break:auto-phrase;text-wrap:pretty}
+figure{margin:0}
+figcaption{font-size:14px;margin-top:8px}
+.txt{max-width:34em}
+.txt h2{margin-bottom:.7em}
+.note{font-size:14px;line-height:1.8}
+:focus-visible{outline:3px solid var(--gate);outline-offset:3px}
+.skip{position:absolute;left:0;top:-60px;background:var(--ink);color:#fff;padding:10px 20px;z-index:99}
+.skip:focus{top:0}
+.btn{display:inline-block;background:var(--gate);color:#fff;text-decoration:none;font-weight:700;padding:13px 26px;line-height:1.5;white-space:nowrap}
+.btn:hover{background:var(--ink)}
+
+.top{position:sticky;top:0;z-index:20;background:#fff;display:flex;align-items:center;gap:26px;padding:10px var(--gut);min-height:68px}
+.logo{margin-right:auto;flex:none;font:400 23px/1.3 "Zen Antique","Hiragino Mincho ProN",serif;letter-spacing:.04em;white-space:nowrap;text-decoration:none;color:var(--gate)}
+.top nav.wide{display:flex;gap:20px;font-size:14px}
+.top nav a,.lang a{text-decoration:none;white-space:nowrap}
+.top nav a:hover,.lang a:hover{text-decoration:underline}
+.lang{display:flex;gap:12px;font-size:13px}
+.lang span{font-weight:700}
+.top .btn{padding:10px 20px;font-size:15px}
+.menu{display:none}
+
+/* 冒頭: 言葉と海、その下に間取り */
+.hero{display:grid;grid-template-columns:minmax(0,42fr) minmax(0,58fr);align-items:stretch}
+.sea img{width:100%;height:clamp(320px,56vh,560px);object-fit:cover;object-position:50% 45%}
+.say{padding:18px 0 0 var(--gut);display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:20px}
+.big span{display:block}
+.big{display:block;font-size:clamp(34px,4.3vw,80px);line-height:1.28}
+.sub{display:block;font:400 15px/1.8 var(--body);margin-top:16px}
+.sub span{display:block}
+.line{grid-column:1/-1;padding:18px var(--gut) 6px}
+.plan{width:100%;overflow:visible}
+.plan rect{fill:#fff;stroke:var(--line);stroke-width:4}
+.plan rect.open{fill:none;stroke-width:1.5;stroke-dasharray:7 6}
+.plan text{font-family:var(--body);fill:var(--ink);text-anchor:middle;dominant-baseline:central}
+.plan .end{font-family:var(--disp)}
+.plan .fine{stroke:var(--line);stroke-width:1.5;fill:none}
+.plan .wave{fill:none;stroke:var(--gate);stroke-width:6;stroke-linecap:round}
+.plan a:hover rect{fill:var(--wall)}
+.facts{display:grid;grid-template-columns:repeat(5,auto);justify-content:space-between;gap:20px;margin:0;padding:22px var(--gut) 40px}
+.facts dt,.info dt,.kit dt{font-size:14px;line-height:1.6}
+.facts dd{margin:0;font-family:var(--disp);font-size:20px;line-height:1.5}
+
+/* 家の中 */
+.house{display:grid;grid-template-columns:236px minmax(0,1fr)}
+.side{position:sticky;top:68px;height:calc(100vh - 68px);padding:18px 22px;display:flex;align-items:center}
+.side svg{max-height:100%}
+.side .here rect{fill:var(--ink)}
+.side .here text{fill:#fff;font-weight:700}
+.plan .sea-r{stroke:none}
+.side .here .wave{stroke:#fff}
+.side .t{display:none}
+.tallplan{display:none}
+.side [data-room=wc] text,.side [data-room=terrace] text{display:none}
+.bar{display:none}
+.rooms>section{padding:clamp(56px,8vw,112px) var(--gut)}
+.rooms .lead{width:calc(100% + var(--gut));max-width:none;margin-bottom:36px}
+.rooms section:has(>.lead:first-child){padding-top:0}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.two .tall{width:76%;justify-self:end}
+.gate{background:var(--gate);color:#fff;display:grid;gap:clamp(28px,5vw,72px)}
+.gate .txt{justify-self:end}
+.gate p:last-child{margin:0}
+.gate h2{font-size:clamp(31px,5vw,72px)}
+.gate p{font-size:17px}
+.yard{background:var(--wall);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.yard ul{list-style:none;margin:0;padding:0}
+.yard li{padding:14px 0;border-top:1.5px solid var(--ink);line-height:1.8}
+.yard li:last-child{border-bottom:1.5px solid var(--ink)}
+.yard b{display:block}
+.play{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:12px;margin-top:36px}
+.play img{width:100%;height:100%;object-fit:cover}
+.play img:nth-child(1){grid-column:1/8}
+.play img:nth-child(2){grid-column:8/13}
+.play img:nth-child(3){grid-column:1/6;max-height:440px}
+.play img:nth-child(4){grid-column:6/13;max-height:440px}
+.rooms>.bath{background:var(--ink);color:#fff}
+.wideimg{aspect-ratio:21/9;object-fit:cover;object-position:50% 62%}
+
+.madori,.out,.voice,.faq,.info{padding:clamp(56px,8vw,112px) var(--gut);max-width:1320px;margin:auto}
+.floors{margin-top:32px;display:grid;gap:26px}
+.floors figure{margin:0;display:grid;grid-template-columns:52px minmax(0,1fr);align-items:center}
+.floors figcaption{font-family:var(--disp);font-size:22px}
+.dir{display:flex;justify-content:space-between;margin:12px 0 44px 52px;font-family:var(--disp);font-size:18px}
+.kit{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,44px);margin:0}
+.kit dt,.info dt{font-weight:700}
+.kit dd,.info dd{margin:0}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2.4vw,34px);margin:36px 0 72px}
+.trio img,.year img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.trio h3,.year h3{margin:18px 0 8px}
+.year{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,1.8vw,26px)}
+.year h3{font-size:30px}
+.year small{font:400 14px var(--body);margin-left:10px}
+.year p{font-size:15px;line-height:1.8}
+.voice{max-width:none;background:var(--wall)}
+.voice>*{max-width:1208px;margin-inline:auto}
+.vh{display:grid;grid-template-columns:1fr 1fr;gap:16px clamp(28px,5vw,80px);align-items:end;margin-bottom:44px}
+.vh p{margin:0;max-width:30em}
+.quotes{display:grid;grid-template-columns:1fr 1fr;gap:44px clamp(28px,5vw,80px)}
+blockquote{margin:0}
+blockquote h3{font-size:clamp(21px,2vw,27px);margin-bottom:10px;margin-left:-.35em}:lang(ja) blockquote h3{margin-left:-.5em}
+blockquote footer{font-size:14px}
+.faq,.info{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:28px}
+.faq details{border-top:1.5px solid var(--ink)}
+.faq details:last-child{border-bottom:1.5px solid var(--ink)}
+.faq summary{cursor:pointer;list-style:none;padding:17px 44px 17px 0;font-weight:700;position:relative;line-height:1.7}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"開く";position:absolute;right:0;font-weight:400;font-size:13px;top:19px}
+.faq details[open] summary::after{content:"閉じる"}
+.faq details div{padding:0 0 20px;max-width:40em}
+.info{padding-top:0}
+.info dl{margin:0}
+.info dl div{display:grid;grid-template-columns:11em minmax(0,1fr);padding:13px 0;border-top:1.5px solid var(--ink)}
+.last{min-height:560px;display:grid;align-items:end;background:url(../images/area/sunset.webp) 50% 60%/cover}
+.last>div{background:#fff;padding:36px var(--gut) 40px;width:min(620px,100%)}
+.last h2{margin-bottom:14px}
+.foot{display:grid;grid-template-columns:auto 1fr;gap:20px 48px;align-items:center;padding:44px var(--gut);font-size:14px}
+.foot nav{display:flex;flex-wrap:wrap;gap:8px 22px}
+.foot nav a{text-decoration:none}.foot nav a:hover{text-decoration:underline}
+.foot p{grid-column:1/-1;margin:0;font-size:13px}
+.cta{display:none}
+
+/* 言葉ごとの表示 */
+:lang(en) .faq summary::after{content:"Open"}:lang(en) .faq details[open] summary::after{content:"Close"}
+:lang(ko) .faq summary::after{content:"열기"}:lang(ko) .faq details[open] summary::after{content:"닫기"}
+
+/* 下層ページ */
+.ph{padding:clamp(44px,6vw,84px) var(--gut) clamp(28px,3.4vw,48px)}
+.ph h1{font-size:clamp(42px,6.4vw,92px);line-height:1.15}
+.ph .lede{font-size:17px;margin:14px 0 0;word-break:auto-phrase}:lang(ko) .ph .lede{word-break:keep-all}
+.top nav [aria-current]{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:.45em}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,80px);padding:clamp(56px,7vw,96px) var(--gut);max-width:1320px;margin:auto}
+.duo h2,.near h2,.amap h2,.inc h2{margin-bottom:.6em}
+.info h2{align-self:start}
+.info>div>p{max-width:38em}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:36px clamp(24px,3.4vw,48px)}
+.cols h3{margin-bottom:8px}.cols p{margin:0}.cols img{width:100%;aspect-ratio:3/2;object-fit:cover;margin-bottom:14px}
+.cols ul,.duo ul,.data ul{margin:0;padding-left:1.2em}
+.wide2{grid-column:1/-1}
+.ask{margin:22px 0 0;font-size:14px}
+
+/* アクセス: 道のりの図 */
+.routes{background:var(--gate);color:#fff;padding-bottom:clamp(40px,5vw,72px)}
+.routes h2{font-size:26px;margin:clamp(28px,4vw,52px) 0 22px}
+.map{display:grid;grid-template-columns:minmax(0,1fr) clamp(190px,18vw,250px)}
+.map ol{list-style:none;margin:0;padding:0}
+.lines{border-right:4px solid #fff}
+.lines>li+li{margin-top:34px}
+.run,.how{width:var(--w);margin-left:auto}
+.from{display:flex;flex-wrap:wrap;gap:0 .8em;align-items:baseline;margin:0 0 4px;line-height:1.5}
+.from b{font:400 24px/1.5 var(--disp)}
+.run ol{display:flex;border-top:4px solid #fff}
+.run ol li{flex:1;position:relative;padding:8px 12px 0 14px;font-size:15px;line-height:1.5}
+.run ol li::before{content:"";position:absolute;left:0;top:0;width:4px;height:20px;background:#fff}
+.how{font-size:14px;line-height:1.7;margin-top:6px;margin-bottom:0;padding:0 14px}
+.goal{padding-left:26px;display:flex;flex-direction:column;justify-content:center}
+.goal p{margin:0;line-height:1.6}
+.reach .hs{align-self:start}
+.goal .ic{font:400 21px/1.5 var(--disp)}
+.goal .last3{padding:6px 0 10px}
+.hs{border:4px solid currentColor;padding:10px 14px;font:400 20px/1.4 "Zen Antique","Hiragino Mincho ProN",serif;letter-spacing:.03em;width:min-content;margin:0}
+.goal svg{width:150px;margin:16px 0 4px}.goal .wave{fill:none;stroke:#fff;stroke-width:5;stroke-linecap:round}
+.scale{font-size:14px;margin:30px 0 0}
+.here-is dl{margin-bottom:28px}
+.here-is iframe{width:100%;height:440px;border:0;display:block}
+.near,.amap{padding:0 var(--gut) clamp(56px,8vw,112px);max-width:1320px;margin:auto}
+.near ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px clamp(20px,3vw,44px)}
+.near li p{margin:0}.near li h3{margin:2px 0 8px}
+.far{font-weight:700;line-height:1.5}
+.sh{margin:64px 0 18px}
+.kit.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.amap img{width:100%;margin-top:22px}
+
+/* 料金: 間取りの部屋のように並べ、幅を金額に合わせる */
+.rates{padding:0 var(--gut) clamp(56px,7vw,96px)}
+.rates ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:minmax(max-content,36fr) minmax(max-content,55fr) minmax(max-content,70fr);border:4px solid var(--ink)}
+.rates li{padding:26px clamp(16px,2vw,30px) 28px}.rates li+li{border-left:4px solid var(--ink)}
+.rates h2{font-size:22px}
+.yen small{font-size:.5em}.yen{font:400 clamp(34px,3.8vw,60px)/1.2 var(--disp);margin:34px 0 4px;white-space:nowrap}
+.unit{font-weight:700;margin:0 0 16px}.d{margin:0;max-width:22em;contain:inline-size}.rates h2{contain:inline-size}
+.add{margin:20px 0 24px!important}
+.info .add div{grid-template-columns:minmax(0,1fr) auto;align-items:baseline}
+.add dt{font-weight:400!important}.add dd{font:400 26px/1.4 var(--disp)}
+.note p{margin:0 0 .7em}
+.inc{background:var(--wall);padding:clamp(40px,5vw,68px) var(--gut)}
+.inc ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 2.2em;font-size:18px}
+
+/* 周辺ガイド: 宿からの近さ */
+.reach{display:grid;grid-template-columns:max-content minmax(0,1fr);padding:0 var(--gut) clamp(48px,6vw,80px)}
+.reach ol{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:1.35fr 1.15fr .85fr 1.1fr 1.5fr;border-top:4px solid var(--ink)}
+.reach li{position:relative;padding:22px 14px 0 18px}
+.reach li::before{content:"";position:absolute;left:18px;top:-11px;width:4px;height:18px;background:var(--ink)}
+.reach .far{margin:0 0 6px}
+.reach a{display:block;line-height:1.5;padding:5px 0;font-size:15px}
+.intro{padding:0 var(--gut);max-width:calc(46em + 2*var(--gut));margin-bottom:clamp(56px,7vw,96px)}
+.guide>h2{position:sticky;top:96px;font-size:clamp(26px,2.7vw,36px)}
+.guide article>p,.data p,.data li,.intro,.guide-note p,.legal p,.legal li,.info>div>p,.note p{word-break:inherit}
+.guide-note{max-width:46em;margin-top:26px}
+.guide article{scroll-margin-top:96px}
+.guide article+article{margin-top:clamp(56px,6vw,84px)}
+.guide h3{font-size:clamp(25px,2.4vw,33px)}
+.ss{margin:4px 0 14px}.guide h3+p:not(.ss),.guide h3+div{margin-top:14px}
+.guide article>p{max-width:40em}
+.one,.pair{margin:20px 0}.one img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}.pair img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.data{background:var(--wall);padding:20px 24px;margin:20px 0}
+.data h4{margin:0 0 6px;font-size:16px;line-height:1.7}.data p{margin:0;font-size:15px}.data ul+p{margin-top:10px}.data li{font-size:15px}
+.legal{max-width:46em;margin:auto;padding:clamp(44px,6vw,84px) var(--gut)}
+.legal h1{font-size:clamp(32px,4.4vw,52px);margin-bottom:.8em}.legal h2{font-size:22px;margin:2em 0 .5em}.legal ul{padding-left:1.2em}.legal a{overflow-wrap:anywhere}
+
+@media(max-width:1180px){.top .wide{display:none!important}.menu{display:block}
+.menu summary{list-style:none;cursor:pointer;font-weight:700;padding:10px 0;line-height:1.5}.menu summary::-webkit-details-marker{display:none}
+.menu[open]>div{position:fixed;inset:68px 0 0;background:#fff;padding:20px var(--gut);overflow:auto}
+.menu nav{display:grid;font-family:var(--disp);font-size:24px}.menu nav a{padding:9px 0}.menu .lang{margin-top:22px;font-size:16px;gap:22px}
+.menu[open] summary{font-size:0}.menu[open] summary::after{content:"閉じる";font-size:16px}:lang(en) .menu[open] summary::after{content:"Close"}:lang(ko) .menu[open] summary::after{content:"닫기"}}
+@media(max-width:860px){
+html{scroll-padding-top:101px}
+body{line-height:1.85;padding-bottom:70px}
+p,dd,li,figcaption,.faq div{word-break:normal}
+.top{min-height:60px;padding-block:6px}.logo{font-size:20px}.menu[open]>div{inset:60px 0 0}
+.hero{display:block}
+.sea img{height:min(52vh,440px);object-position:8% 40%}
+.say{padding:18px var(--gut) 22px}
+.big{font-size:clamp(33px,10.8vw,52px);line-height:1.22}
+.big span:nth-child(n+2){display:inline}
+.sub{margin-top:10px;font-size:14px}.sub span{display:inline}
+.say .btn{display:none}
+.line{padding:26px 14px 0;}
+.line .plan text{font-size:var(--m,36px)}.line .plan .s,.line .plan [data-room=wc] text{display:none}
+.facts{grid-template-columns:1fr 1fr;padding-block:26px 44px;gap:16px 20px}.facts dd{font-size:18px}
+.house{display:block}.side{display:none}
+.bar{display:flex;position:sticky;top:60px;z-index:10;background:#fff;height:42px;border-block:2px solid var(--ink)}
+.bar a{flex-basis:0;border-right:2px solid var(--ink);display:grid;place-items:center;text-decoration:none;font-size:13px;overflow:hidden;white-space:nowrap}
+.bar a:last-child{border-right:0}
+.bar a span{display:none}.gate .txt{justify-self:start}.bar .here{background:var(--ink);color:#fff;font-weight:700;flex:none!important;padding:0 14px}.bar .here span{display:block}
+.two,.yard,.kit,.trio,.vh,.quotes,.faq,.info{grid-template-columns:minmax(0,1fr)}
+.rooms .lead{width:calc(100% + 2*var(--gut));margin-inline:calc(-1*var(--gut))}
+.wideimg{aspect-ratio:4/3}
+.two .tall{width:78%}
+.play{gap:8px}.play img:nth-child(1){grid-column:1/-1}.play img:nth-child(2){grid-column:1/-1}.play img:nth-child(3){grid-column:1/7}.play img:nth-child(4){grid-column:7/13}
+.floors,.dir{display:none}.tallplan{display:block;max-width:400px;margin:28px auto 44px}
+.trio{gap:40px;margin-bottom:56px}
+.year{grid-template-columns:1fr 1fr;gap:28px 14px}.year small{display:block;margin:2px 0 0}
+.info dl div{grid-template-columns:1fr}
+.last{min-height:74vh}
+.foot{grid-template-columns:1fr}
+.cta{display:block;position:fixed;inset:auto 0 0;background:#fff;padding:9px var(--gut) calc(9px + env(safe-area-inset-bottom));z-index:15;transform:translateY(110%);transition:transform .25s}
+.cta.on{transform:none}.cta .btn{display:block;text-align:center}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media(max-width:860px){
+.duo,.cols,.near ul,.kit.four{grid-template-columns:minmax(0,1fr)}
+.near ul{gap:28px}.duo{gap:36px}
+.map{display:block}.run ol{flex-wrap:wrap;padding-top:6px;gap:0 1em}.run ol li{flex:none;padding:0;font-size:14px}.run ol li::before{display:none}
+.run{padding-right:12px}.run ol{margin-right:-12px}
+.how{width:100%;padding:0 14px 0 0}
+.lines>li+li{margin-top:28px}
+.goal{align-items:flex-end;text-align:right;padding:16px 0 0;border-right:4px solid #fff;padding-right:16px}
+.here-is iframe{height:340px}
+.rates ol{display:block}.rates li+li{border-left:0;border-top:4px solid var(--ink)}
+.rates li{padding:20px 18px}.yen{font-size:42px;margin-top:10px}.unit{margin-bottom:8px}
+.hs{width:max-content}.reach{display:block}.reach ol{display:block;margin:0 0 0 20px;border-top:0;border-left:4px solid var(--ink)}
+.reach li{padding:20px 0 0 22px}.reach li::before{left:-4px;top:32px;width:18px;height:4px}
+.guide>h2{position:static}
+.guide article{scroll-margin-top:76px}
+}
+@media(max-width:860px){main dd,main li:not(.guide li),.legal li{word-break:auto-phrase}:lang(ko) main dd,:lang(ko) main li{word-break:keep-all}.ask{text-wrap:balance;overflow-wrap:anywhere}}
+.guide-note p:first-child{word-break:auto-phrase}:lang(ko) .guide-note p{word-break:keep-all}
