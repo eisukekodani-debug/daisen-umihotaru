@@ -113,7 +113,7 @@
   <!-- 料金・宿泊プランページ 日本語版 -->
   <url>
     <loc>https://www.d-umihotaru.com/plan.html</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.d-umihotaru.com/plan.html" />
@@ -125,7 +125,7 @@
   <!-- 料金・宿泊プランページ 英語版 -->
   <url>
     <loc>https://www.d-umihotaru.com/plan.en.html</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.d-umihotaru.com/plan.html" />
@@ -137,7 +137,7 @@
   <!-- 料金・宿泊プランページ 韓国語版 -->
   <url>
     <loc>https://www.d-umihotaru.com/plan.kr.html</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="ja" href="https://www.d-umihotaru.com/plan.html" />
